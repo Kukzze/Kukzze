@@ -27,6 +27,7 @@ hero({
     [["● ", G], ["excelmasters.in       ", T], ["active (running)   ", G], ["ast formula engine · sheetsense diagnostics", D]],
     [["● ", G], ["chic-builder.app      ", T], ["active (running)   ", G], ["1rm kinematics · progressive overload", D]],
     [["● ", P], ["mongo-next-sentinel   ", T], ["v1.1.0 released    ", P], ["pool leak detector · circuit breaker", D]],
+    [["● ", P], ["next-move             ", T], ["v1.0.0 released    ", P], ["stockfish 19 chess analysis · rust + tauri", D]],
     [["● ", P], ["formula-core          ", T], ["open core          ", P], ["zero-dep tokenizer → ast → evaluator", D]],
     [[" ", D]],
     [["❯ ", G], ["funding status ", T], ["--capital --grants", D]],
@@ -43,7 +44,7 @@ hero({
 header("h-telemetry.svg", "00", "Live Telemetry", "regenerated every 6h from the github graphql api", C.cyan);
 header("h-ventures.svg", "01", "Ventures", "products in production", C.mongo);
 header("h-systems.svg", "02", "Live Production Systems", "telemetry · releases · ci health", C.cyan);
-header("h-packages.svg", "03", "Open Core & Packages", "libraries i author & maintain", C.violet);
+header("h-packages.svg", "03", "Open Core & Packages", "libraries & apps i author & maintain", C.violet);
 header("h-upstream.svg", "04", "Upstream Hall of Fame", "contributions to projects i depend on", C.yc);
 header("h-stack.svg", "05", "Compiler Targets & Stack", "what i ship with", C.indigo);
 header("h-matrix.svg", "06", "Contribution Matrix", "isometric · regenerated daily", C.mongo);
@@ -73,6 +74,13 @@ card({
   status: "CI PASSING", statusColor: C.mongo,
   bullets: ["Microsecond CMAP event tracking per route handler and server action", "Self-healing circuit breaker: CLOSED → OPEN → HALF-OPEN", "Prometheus scrape endpoint for Grafana · dual ESM + CJS builds · CodeQL scanned"],
   chips: [["typescript", C.ts], ["mongodb 6/7", C.mongo], ["next.js 15", C.text], ["prometheus", C.yc], ["bun test", C.rust]],
+});
+card({
+  file: "p-nextmove.svg", w: 1200, h: 272, accent: C.java, accent2: C.mongo, kicker: "DESKTOP APP · OPEN SOURCE", title: "Next Move", title2: "v1.0.0",
+  tagline: "Chess analysis for Windows: native Stockfish 19 on every core, Syzygy endgame tablebases and full game review",
+  status: "RELEASED", statusColor: C.mongo,
+  bullets: ["Best move, up to five lines and win/draw/loss odds the moment a position changes", "Five-piece endgames solved exactly from Syzygy tables · game review with accuracy, mistakes and blunders", "Rust + Tauri 2 shell runs the engine at below-normal priority with automatic restart · single portable exe"],
+  chips: [["rust", C.rust], ["tauri 2", C.yc], ["stockfish 19", C.mongo], ["syzygy", C.cyan], ["javascript", C.java]],
 });
 card({
   file: "p-formulacore.svg", accent: C.violet, kicker: "OPEN CORE · EXCEL MASTERS", title: "formula-core",

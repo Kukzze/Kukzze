@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-label="Next Move — Chess analysis for Windows: native Stockfish 19 on every core, Syzygy endgame tablebases and full game review">
+  <title>Next Move — Chess analysis for Windows: native Stockfish 19 on every core, Syzygy endgame tablebases and full game review</title>
+  <defs>
+    <linearGradient id="pnextmovesvg-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b85c00" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#d5dbe7" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#00994d" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="pnextmovesvg-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef1f8"/>
+    </linearGradient>
+    <radialGradient id="pnextmovesvg-orb" cx=".85" cy="0" r=".9">
+      <stop offset="0" stop-color="#b85c00" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#b85c00" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pnextmovesvg-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#0b1020" stroke-opacity=".035"/>
+    </pattern>
+    <filter id="pnextmovesvg-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .9 } 100% { transform: scale(3.2); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important } }
+  </style>
+  
+  <rect x=".5" y=".5" width="1199" height="271" rx="14" fill="url(#pnextmovesvg-glass)"/>
+  <rect x=".5" y=".5" width="1199" height="271" rx="14" fill="url(#pnextmovesvg-grid)"/>
+  <rect x=".5" y=".5" width="1199" height="271" rx="14" fill="url(#pnextmovesvg-orb)"/>
+  <rect x=".5" y=".5" width="1199" height="271" rx="14" fill="none" stroke="url(#pnextmovesvg-border)" stroke-width="1"/>
+  <text x="30" y="40" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.5" fill="#b85c00">DESKTOP APP · OPEN SOURCE</text>
+  
+  <circle cx="1099.88" cy="36" r="4" fill="#00994d" filter="url(#pnextmovesvg-glow)"/>
+  <circle cx="1099.88" cy="36" r="4" fill="none" stroke="#00994d" class="pulse"/>
+  <text x="1170" y="40" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#00994d">RELEASED</text>
+  <text x="30" y="80" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-.6" fill="#141a2e">Next Move<tspan fill="#4b5468" font-weight="400" font-size="18"> v1.0.0</tspan></text>
+  <text x="30" y="110" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#4b5468">Chess analysis for Windows: native Stockfish 19 on every core, Syzygy endgame tablebases and full game review</text>
+  <line x1="30" y1="128" x2="1170" y2="128" stroke="#d5dbe7"/>
+  <text x="30" y="152" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#141a2e" fill-opacity=".86"><tspan fill="#b85c00">▸ </tspan>Best move, up to five lines and win/draw/loss odds the moment a position changes</text><text x="30" y="177" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#141a2e" fill-opacity=".86"><tspan fill="#b85c00">▸ </tspan>Five-piece endgames solved exactly from Syzygy tables · game review with accuracy, mistakes and blunders</text><text x="30" y="202" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#141a2e" fill-opacity=".86"><tspan fill="#b85c00">▸ </tspan>Rust + Tauri 2 shell runs the engine at below-normal priority with automatic restart · single portable exe</text>
+  <g transform="translate(30,226)">
+      <rect width="44.84" height="22" rx="11" fill="#a0522d" fill-opacity=".12" stroke="#a0522d" stroke-opacity=".45"/>
+      <text x="22.42" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a0522d">rust</text>
+    </g><g transform="translate(82.84,226)">
+      <rect width="64.97" height="22" rx="11" fill="#d9480f" fill-opacity=".12" stroke="#d9480f" stroke-opacity=".45"/>
+      <text x="32.485" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#d9480f">tauri 2</text>
+    </g><g transform="translate(155.81,226)">
+      <rect width="98.52" height="22" rx="11" fill="#00994d" fill-opacity=".12" stroke="#00994d" stroke-opacity=".45"/>
+      <text x="49.26" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#00994d">stockfish 19</text>
+    </g><g transform="translate(262.33,226)">
+      <rect width="58.26" height="22" rx="11" fill="#0e7490" fill-opacity=".12" stroke="#0e7490" stroke-opacity=".45"/>
+      <text x="29.13" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#0e7490">syzygy</text>
+    </g><g transform="translate(328.59,226)">
+      <rect width="85.1" height="22" rx="11" fill="#b85c00" fill-opacity=".12" stroke="#b85c00" stroke-opacity=".45"/>
+      <text x="42.55" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#b85c00">javascript</text>
+    </g>
+</svg>

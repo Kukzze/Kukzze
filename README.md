@@ -126,6 +126,13 @@ flowchart LR
       <td><a href="https://github.com/Kukzze/mongo-next-sentinel/actions"><img src="https://img.shields.io/github/actions/workflow/status/Kukzze/mongo-next-sentinel/ci.yml?branch=main&style=flat-square&label=ci&labelColor=0c101d" alt="CI" /></a> <img src="https://img.shields.io/github/actions/workflow/status/Kukzze/mongo-next-sentinel/codeql.yml?branch=main&style=flat-square&label=codeql&labelColor=0c101d" alt="CodeQL" /></td>
     </tr>
     <tr>
+      <td><a href="https://github.com/Kukzze/next-move"><b>next-move</b></a></td>
+      <td><code>desktop app</code></td>
+      <td><img src="https://img.shields.io/github/last-commit/Kukzze/next-move?style=flat-square&label=%E2%97%8F&labelColor=0c101d&color=8b93ff" alt="last commit" /></td>
+      <td><a href="https://github.com/Kukzze/next-move/releases"><img src="https://img.shields.io/github/v/release/Kukzze/next-move?style=flat-square&label=release&labelColor=0c101d&color=00ED64" alt="release" /></a></td>
+      <td><a href="https://github.com/Kukzze/next-move/actions"><img src="https://img.shields.io/github/actions/workflow/status/Kukzze/next-move/ci.yml?branch=main&style=flat-square&label=ci&labelColor=0c101d" alt="CI" /></a></td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/ExcelMasters-in/formula-core"><b>formula-core</b></a></td>
       <td><code>library</code></td>
       <td><img src="https://img.shields.io/github/last-commit/ExcelMasters-in/formula-core?style=flat-square&label=%E2%97%8F&labelColor=0c101d&color=8b93ff" alt="last commit" /></td>
@@ -194,6 +201,13 @@ stateDiagram-v2
 ```
 
 </details>
+
+<a href="https://github.com/Kukzze/next-move">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/p-nextmove.svg" />
+  <img src="assets/p-nextmove.svg" width="100%" alt="Next Move v1.0.0 — chess analysis for Windows with native Stockfish 19, Syzygy endgame tablebases and full game review" />
+</picture>
+</a>
 
 <p align="center">
   <a href="https://github.com/ExcelMasters-in/formula-core">
@@ -324,8 +338,8 @@ stateDiagram-v2
   </picture>
   <br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,nodejs,bun,tailwind,vite,mongodb,vercel,aws,githubactions&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,bun,tailwind,vite,mongodb,vercel,aws,githubactions&theme=dark" alt="Next.js, React, Node.js, Bun, Tailwind, Vite, MongoDB, Vercel, AWS, GitHub Actions" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,nodejs,bun,tailwind,vite,tauri,mongodb,vercel,aws,githubactions&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,bun,tailwind,vite,tauri,mongodb,vercel,aws,githubactions&theme=dark" alt="Next.js, React, Node.js, Bun, Tailwind, Vite, Tauri, MongoDB, Vercel, AWS, GitHub Actions" />
   </picture>
 </p>
 
