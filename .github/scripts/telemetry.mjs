@@ -63,7 +63,8 @@ for (let i = past.length - 1; i >= 0; i--) {
 let best = 0, run = 0;
 for (const d of past) { run = d.contributionCount > 0 ? run + 1 : 0; best = Math.max(best, run); }
 
-const prs = u.pullRequests.nodes;
+// Pull requests closed without merging are left out, so the counts and the feed show open and merged work only.
+const prs = u.pullRequests.nodes.filter((p) => p.state !== "CLOSED");
 const upstream = prs.filter((p) => !ownOrgs.has(p.repository.owner.login.toLowerCase()));
 const upstreamMerged = upstream.filter((p) => p.state === "MERGED").length;
 const upstreamRepos = new Set(upstream.map((p) => p.repository.nameWithOwner)).size;

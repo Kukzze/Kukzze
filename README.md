@@ -268,25 +268,11 @@ stateDiagram-v2
       <td><img src="https://img.shields.io/github/pulls/detail/state/biomejs/biome/12704?style=flat-square&label=&labelColor=0c101d" alt="status" /></td>
     </tr>
     <tr>
-      <td><img src="https://avatars.githubusercontent.com/u/26492485?s=64" width="28" alt="discord.js" /></td>
-      <td><a href="https://github.com/discordjs/discord.js/pull/11667"><b>discordjs/discord.js</b> #11667</a></td>
-      <td>Recover from invalid transition when <code>lastTransitionId</code> is 0</td>
-      <td>DAVE MLS end-to-end-encrypted voice session recovery</td>
-      <td><img src="https://img.shields.io/github/pulls/detail/state/discordjs/discord.js/11667?style=flat-square&label=&labelColor=0c101d" alt="status" /></td>
-    </tr>
-    <tr>
       <td><img src="https://avatars.githubusercontent.com/u/7565578?s=64" width="28" alt="MDN" /></td>
       <td><a href="https://github.com/mdn/content/pull/46305"><b>mdn/content</b> #46305</a></td>
       <td>Document origin-keyed agent clusters by default</td>
       <td>WHATWG HTML process-isolation semantics and the <code>?0</code> opt-out</td>
       <td><img src="https://img.shields.io/github/pulls/detail/state/mdn/content/46305?style=flat-square&label=&labelColor=0c101d" alt="status" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://avatars.githubusercontent.com/u/3637556?s=64" width="28" alt="DefinitelyTyped" /></td>
-      <td><a href="https://github.com/DefinitelyTyped/DefinitelyTyped/pull/75855"><b>DefinitelyTyped</b> #75855</a></td>
-      <td><code>jqueryui</code>: <code>JQuery.TriggeredEvent</code> for widget callbacks</td>
-      <td>Full contextual inference on widget event handlers</td>
-      <td><img src="https://img.shields.io/github/pulls/detail/state/DefinitelyTyped/DefinitelyTyped/75855?style=flat-square&label=&labelColor=0c101d" alt="status" /></td>
     </tr>
     <tr>
       <td><img src="https://avatars.githubusercontent.com/u/3637556?s=64" width="28" alt="DefinitelyTyped" /></td>
