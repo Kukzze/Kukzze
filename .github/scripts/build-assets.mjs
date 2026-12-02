@@ -16,16 +16,17 @@ const P = C.violet, G = C.mongo, D = C.dim, T = C.text, Y = C.cyan;
 
 hero({
   name: "Daksh Rawat",
-  subtitle: "founder · systems architect · compilers · distributed runtimes",
+  subtitle: "co-founder @ kodawa · systems architect · compilers · distributed runtimes",
   host: "kukzze@obsidian — zsh — 120×32",
   uplink: "github.com/Kukzze",
   lines: [
     [["❯ ", G], ["whoami", T]],
-    [["daksh rawat", T], [" · @kukzze · founder & systems architect · india", D]],
+    [["daksh rawat", T], [" · @kukzze · co-founder @ kodawa · systems architect · india", D]],
     [[" ", D]],
     [["❯ ", G], ["systemctl status ", T], ["--ventures --packages", D]],
+    [["● ", G], ["kodawa.vercel.app     ", T], ["active (running)   ", G], ["full-stack web studio · co-founded with khushi", D]],
     [["● ", G], ["excelmasters.in       ", T], ["active (running)   ", G], ["ast formula engine · sheetsense diagnostics", D]],
-    [["● ", G], ["chic-builder.app      ", T], ["active (running)   ", G], ["1rm kinematics · progressive overload", D]],
+    [["● ", G], ["chic-builder.app      ", T], ["live on google play", G], [" 1rm kinematics · progressive overload", D]],
     [["● ", P], ["mongo-next-sentinel   ", T], ["v1.1.0 released    ", P], ["pool leak detector · circuit breaker", D]],
     [["● ", P], ["next-move             ", T], ["v1.0.0 released    ", P], ["stockfish 19 chess analysis · rust + tauri", D]],
     [["● ", P], ["formula-core          ", T], ["open core          ", P], ["zero-dep tokenizer → ast → evaluator", D]],
@@ -57,6 +58,13 @@ programs([
 treasury({ capital: CAPITAL_SECURED_USD, awsGranted: AWS_CREDITS_USD, awsUsed: AWS_CREDITS_USED, awsSynced: AWS_SYNCED, awsSource: AWS_CREDITS_SOURCE });
 
 card({
+  file: "v-kodawa.svg", w: 1200, h: 272, accent: C.text, accent2: C.violet, kicker: "STUDIO · CO-FOUNDED WITH KHUSHI", title: "Kodawa", title2: "kodawa.vercel.app",
+  tagline: "Full-stack web studio: websites, web apps and digital products, crafted to the last pixel",
+  status: "TAKING PROJECTS", statusColor: C.mongo,
+  bullets: ["Stores, SaaS, 3D storefronts and product sites, designed and engineered from scratch", "Fixed quotes from $299 · inquiries land straight on WhatsApp", "Lighthouse 100 on SEO and best practices · fluid GSAP + Lenis motion, zero frameworks"],
+  chips: [["next.js", C.text], ["react", C.ts], ["three.js", C.cyan], ["gsap", C.mongo], ["vercel", C.indigo]],
+});
+card({
   file: "v-excelmasters.svg", accent: C.mongo, accent2: C.indigo, kicker: "VENTURE · 01", title: "Excel Masters",
   tagline: "Deterministic spreadsheet engine & game intelligence", status: "LIVE", statusColor: C.mongo,
   bullets: ["AST compiler executes formulas with strict deterministic accuracy", "SheetSense™ formula diagnostics, in the browser", "Hands-on formula arenas instead of passive video"],
@@ -64,8 +72,8 @@ card({
 });
 card({
   file: "v-chicbuilder.svg", accent: C.violet, accent2: C.mongo, kicker: "VENTURE · 02", title: "Chic Builder",
-  tagline: "Offline workout tracker & ranked fitness PWA", status: "LIVE", statusColor: C.mongo,
-  bullets: ["900+ exercise catalog & custom routine builder", "Progressive overload & multi-formula 1RM models", "Offline-first sync for uninterrupted gym sessions"],
+  tagline: "Offline workout tracker & ranked fitness app", status: "ON GOOGLE PLAY", statusColor: C.mongo,
+  bullets: ["900+ exercise catalog & custom routine builder", "Progressive overload & multi-formula 1RM models", "Offline-first, now live on Google Play"],
   chips: [["next.js", C.text], ["mongodb", C.mongo], ["pwa", C.violet], ["kinematics", C.cyan]],
 });
 card({

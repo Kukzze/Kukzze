@@ -16,8 +16,10 @@
 </picture>
 
 <p align="center">
+  <a href="https://kodawa.vercel.app/"><img src="https://img.shields.io/badge/kodawa.-0c101d?style=flat-square&logo=vercel&logoColor=ffffff" alt="Kodawa" /></a>
   <a href="https://www.excelmasters.in/"><img src="https://img.shields.io/badge/excelmasters.in-0c101d?style=flat-square&logo=googlechrome&logoColor=00ED64" alt="Excel Masters" /></a>
   <a href="https://chic-builder.vercel.app/"><img src="https://img.shields.io/badge/chic--builder-0c101d?style=flat-square&logo=vercel&logoColor=8b93ff" alt="Chic Builder" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder"><img src="https://img.shields.io/badge/google%20play-0c101d?style=flat-square&logo=googleplay&logoColor=00ED64" alt="Chic Builder on Google Play" /></a>
   <a href="https://linkedin.com/in/kukzze"><img src="https://img.shields.io/badge/linkedin-0c101d?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <a href="https://discord.gg/7vaHhewmtJ"><img src="https://img.shields.io/badge/discord-0c101d?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord" /></a>
   <a href="https://youtube.com/@kukzze"><img src="https://img.shields.io/badge/youtube-0c101d?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
@@ -60,6 +62,13 @@
   <img src="assets/h-ventures.svg" width="100%" alt="01 — Ventures" />
 </picture>
 
+<a href="https://kodawa.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/v-kodawa.svg" />
+  <img src="assets/v-kodawa.svg" width="100%" alt="Kodawa — full-stack web studio co-founded with Khushi: websites, web apps and digital products" />
+</picture>
+</a>
+
 <p align="center">
   <a href="https://www.excelmasters.in/">
   <picture>
@@ -70,7 +79,7 @@
   <a href="https://chic-builder.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/light/v-chicbuilder.svg" />
-    <img src="assets/v-chicbuilder.svg" width="49.5%" alt="Chic Builder — offline workout tracker and ranked fitness PWA" />
+    <img src="assets/v-chicbuilder.svg" width="49.5%" alt="Chic Builder — offline workout tracker and ranked fitness app, live on Google Play" />
   </picture>
   </a>
 </p>
@@ -105,6 +114,13 @@ flowchart LR
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://kodawa.vercel.app/"><b>kodawa.vercel.app</b></a></td>
+      <td><code>studio site</code></td>
+      <td><img src="https://img.shields.io/website?url=https%3A%2F%2Fkodawa.vercel.app&style=flat-square&label=%E2%97%8F&labelColor=0c101d&up_message=online&up_color=00ED64&down_message=offline&down_color=f85149" alt="uptime" /></td>
+      <td><img src="https://img.shields.io/badge/continuous-0c101d?style=flat-square" alt="continuous" /></td>
+      <td><img src="https://img.shields.io/badge/vercel-edge-0c101d?style=flat-square&logo=vercel&labelColor=0c101d&color=5e6ad2" alt="vercel" /></td>
+    </tr>
+    <tr>
       <td><a href="https://www.excelmasters.in/"><b>excelmasters.in</b></a></td>
       <td><code>web platform</code></td>
       <td><img src="https://img.shields.io/website?url=https%3A%2F%2Fwww.excelmasters.in&style=flat-square&label=%E2%97%8F&labelColor=0c101d&up_message=online&up_color=00ED64&down_message=offline&down_color=f85149" alt="uptime" /></td>
@@ -113,9 +129,9 @@ flowchart LR
     </tr>
     <tr>
       <td><a href="https://chic-builder.vercel.app/"><b>chic-builder</b></a></td>
-      <td><code>pwa</code></td>
+      <td><code>pwa · android</code></td>
       <td><img src="https://img.shields.io/website?url=https%3A%2F%2Fchic-builder.vercel.app&style=flat-square&label=%E2%97%8F&labelColor=0c101d&up_message=online&up_color=00ED64&down_message=offline&down_color=f85149" alt="uptime" /></td>
-      <td><img src="https://img.shields.io/badge/continuous-0c101d?style=flat-square" alt="continuous" /></td>
+      <td><a href="https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder"><img src="https://img.shields.io/badge/google%20play-live-0c101d?style=flat-square&logo=googleplay&labelColor=0c101d&color=00ED64" alt="Google Play" /></a></td>
       <td><img src="https://img.shields.io/badge/vercel-edge-0c101d?style=flat-square&logo=vercel&labelColor=0c101d&color=5e6ad2" alt="vercel" /></td>
     </tr>
     <tr>
