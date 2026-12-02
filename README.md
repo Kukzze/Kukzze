@@ -23,7 +23,7 @@
   <a href="https://kukzze.kodawa.dev/"><img src="https://img.shields.io/badge/kukzze.kodawa.dev-0c101d?style=flat-square&logo=googlechrome&logoColor=f2b65a" alt="My website" /></a>
   <a href="https://kodawa.dev/"><img src="https://img.shields.io/badge/kodawa.-0c101d?style=flat-square&logo=vercel&logoColor=ffffff" alt="Kodawa" /></a>
   <a href="https://www.excelmasters.in/"><img src="https://img.shields.io/badge/excelmasters.in-0c101d?style=flat-square&logo=googlechrome&logoColor=00ED64" alt="Excel Masters" /></a>
-  <a href="https://chic-builder.vercel.app/"><img src="https://img.shields.io/badge/chic--builder-0c101d?style=flat-square&logo=vercel&logoColor=8b93ff" alt="Chic Builder" /></a>
+  <a href="https://chic-builder.kodawa.dev/"><img src="https://img.shields.io/badge/chic--builder-0c101d?style=flat-square&logo=vercel&logoColor=8b93ff" alt="Chic Builder" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder"><img src="https://img.shields.io/badge/google%20play-0c101d?style=flat-square&logo=googleplay&logoColor=00ED64" alt="Chic Builder on Google Play" /></a>
   <a href="https://linkedin.com/in/kukzze"><img src="https://img.shields.io/badge/linkedin-0c101d?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <a href="https://discord.gg/7vaHhewmtJ"><img src="https://img.shields.io/badge/discord-0c101d?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord" /></a>
@@ -81,7 +81,7 @@
     <img src="assets/v-excelmasters.svg" width="49.5%" alt="Excel Masters — deterministic spreadsheet engine & game intelligence" />
   </picture>
   </a>
-  <a href="https://chic-builder.vercel.app/">
+  <a href="https://chic-builder.kodawa.dev/">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/light/v-chicbuilder.svg" />
     <img src="assets/v-chicbuilder.svg" width="49.5%" alt="Chic Builder — offline workout tracker and ranked fitness app, live on Google Play" />
@@ -133,9 +133,9 @@ flowchart LR
       <td><img src="https://img.shields.io/badge/vercel-edge-0c101d?style=flat-square&logo=vercel&labelColor=0c101d&color=5e6ad2" alt="vercel" /></td>
     </tr>
     <tr>
-      <td><a href="https://chic-builder.vercel.app/"><b>chic-builder</b></a></td>
+      <td><a href="https://chic-builder.kodawa.dev/"><b>chic-builder</b></a></td>
       <td><code>pwa · android</code></td>
-      <td><img src="https://img.shields.io/website?url=https%3A%2F%2Fchic-builder.vercel.app&style=flat-square&label=%E2%97%8F&labelColor=0c101d&up_message=online&up_color=00ED64&down_message=offline&down_color=f85149" alt="uptime" /></td>
+      <td><img src="https://img.shields.io/website?url=https%3A%2F%2Fchic-builder.kodawa.dev&style=flat-square&label=%E2%97%8F&labelColor=0c101d&up_message=online&up_color=00ED64&down_message=offline&down_color=f85149" alt="uptime" /></td>
       <td><a href="https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder"><img src="https://img.shields.io/badge/google%20play-live-0c101d?style=flat-square&logo=googleplay&labelColor=0c101d&color=00ED64" alt="Google Play" /></a></td>
       <td><img src="https://img.shields.io/badge/vercel-edge-0c101d?style=flat-square&logo=vercel&labelColor=0c101d&color=5e6ad2" alt="vercel" /></td>
     </tr>
