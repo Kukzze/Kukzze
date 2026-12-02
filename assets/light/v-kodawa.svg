@@ -2,20 +2,20 @@
   <title>Kodawa — Full-stack web studio: websites, web apps and digital products, crafted to the last pixel</title>
   <defs>
     <linearGradient id="vkodawasvg-border" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#141a2e" stop-opacity=".9"/>
-      <stop offset=".5" stop-color="#d5dbe7" stop-opacity=".6"/>
-      <stop offset="1" stop-color="#5b63e6" stop-opacity=".8"/>
+      <stop offset="0" stop-color="#211a10" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#e5dccd" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#a8641a" stop-opacity=".8"/>
     </linearGradient>
     <linearGradient id="vkodawasvg-glass" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#eef1f8"/>
+      <stop offset="1" stop-color="#f6f1e8"/>
     </linearGradient>
     <radialGradient id="vkodawasvg-orb" cx=".85" cy="0" r=".9">
-      <stop offset="0" stop-color="#141a2e" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#141a2e" stop-opacity="0"/>
+      <stop offset="0" stop-color="#211a10" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#211a10" stop-opacity="0"/>
     </radialGradient>
     <pattern id="vkodawasvg-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#0b1020" stroke-opacity=".035"/>
+      <path d="M24 0H0V24" fill="none" stroke="#1a140c" stroke-opacity=".035"/>
     </pattern>
     <filter id="vkodawasvg-glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -31,29 +31,29 @@
   <rect x=".5" y=".5" width="1199" height="271" rx="14" fill="url(#vkodawasvg-grid)"/>
   <rect x=".5" y=".5" width="1199" height="271" rx="14" fill="url(#vkodawasvg-orb)"/>
   <rect x=".5" y=".5" width="1199" height="271" rx="14" fill="none" stroke="url(#vkodawasvg-border)" stroke-width="1"/>
-  <text x="30" y="40" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.5" fill="#141a2e">STUDIO · CO-FOUNDED WITH KHUSHI</text>
+  <text x="30" y="40" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.5" fill="#211a10">STUDIO · CO-FOUNDED WITH KHUSHI</text>
   
   <circle cx="1050.775" cy="36" r="4" fill="#00994d" filter="url(#vkodawasvg-glow)"/>
   <circle cx="1050.775" cy="36" r="4" fill="none" stroke="#00994d" class="pulse"/>
   <text x="1170" y="40" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#00994d">TAKING PROJECTS</text>
-  <text x="30" y="80" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-.6" fill="#141a2e">Kodawa<tspan fill="#4b5468" font-weight="400" font-size="18"> kodawa.vercel.app</tspan></text>
-  <text x="30" y="110" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#4b5468">Full-stack web studio: websites, web apps and digital products, crafted to the last pixel</text>
-  <line x1="30" y1="128" x2="1170" y2="128" stroke="#d5dbe7"/>
-  <text x="30" y="152" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#141a2e" fill-opacity=".86"><tspan fill="#141a2e">▸ </tspan>Stores, SaaS, 3D storefronts and product sites, designed and engineered from scratch</text><text x="30" y="177" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#141a2e" fill-opacity=".86"><tspan fill="#141a2e">▸ </tspan>Packages from $149, add-ons and a live estimate · inquiries land on WhatsApp</text><text x="30" y="202" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#141a2e" fill-opacity=".86"><tspan fill="#141a2e">▸ </tspan>Lighthouse 100 on SEO and best practices · fluid GSAP + Lenis motion, zero frameworks</text>
+  <text x="30" y="80" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-.6" fill="#211a10">Kodawa<tspan fill="#6b6153" font-weight="400" font-size="18"> kodawa.vercel.app</tspan></text>
+  <text x="30" y="110" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#6b6153">Full-stack web studio: websites, web apps and digital products, crafted to the last pixel</text>
+  <line x1="30" y1="128" x2="1170" y2="128" stroke="#e5dccd"/>
+  <text x="30" y="152" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>Stores, SaaS, 3D storefronts and product sites, designed and engineered from scratch</text><text x="30" y="177" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>Packages from $149, add-ons and a live estimate · inquiries land on WhatsApp</text><text x="30" y="202" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>Lighthouse 100 on SEO and best practices · fluid GSAP + Lenis motion, zero frameworks</text>
   <g transform="translate(30,226)">
-      <rect width="64.97" height="22" rx="11" fill="#141a2e" fill-opacity=".12" stroke="#141a2e" stroke-opacity=".45"/>
-      <text x="32.485" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#141a2e">next.js</text>
+      <rect width="64.97" height="22" rx="11" fill="#211a10" fill-opacity=".12" stroke="#211a10" stroke-opacity=".45"/>
+      <text x="32.485" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#211a10">next.js</text>
     </g><g transform="translate(102.97,226)">
       <rect width="51.55" height="22" rx="11" fill="#3178c6" fill-opacity=".12" stroke="#3178c6" stroke-opacity=".45"/>
       <text x="25.775" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#3178c6">react</text>
     </g><g transform="translate(162.51999999999998,226)">
-      <rect width="71.68" height="22" rx="11" fill="#0e7490" fill-opacity=".12" stroke="#0e7490" stroke-opacity=".45"/>
-      <text x="35.84" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#0e7490">three.js</text>
+      <rect width="71.68" height="22" rx="11" fill="#c2410c" fill-opacity=".12" stroke="#c2410c" stroke-opacity=".45"/>
+      <text x="35.84" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#c2410c">three.js</text>
     </g><g transform="translate(242.2,226)">
       <rect width="44.84" height="22" rx="11" fill="#00994d" fill-opacity=".12" stroke="#00994d" stroke-opacity=".45"/>
       <text x="22.42" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#00994d">gsap</text>
     </g><g transform="translate(295.03999999999996,226)">
-      <rect width="58.26" height="22" rx="11" fill="#4f5bd5" fill-opacity=".12" stroke="#4f5bd5" stroke-opacity=".45"/>
-      <text x="29.13" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#4f5bd5">vercel</text>
+      <rect width="58.26" height="22" rx="11" fill="#b7791f" fill-opacity=".12" stroke="#b7791f" stroke-opacity=".45"/>
+      <text x="29.13" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#b7791f">vercel</text>
     </g>
 </svg>

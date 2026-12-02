@@ -1,3 +1,7 @@
+<a href="https://kukzze.vercel.app/">
+  <img src="assets/intro.svg" width="100%" alt="Daksh Rawat, aka Kukzze: engineer, founder and athlete from India. Rust by day, iron by night. Co-founder of Kodawa." />
+</a>
+
 <a href="https://github.com/Kukzze">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg" />

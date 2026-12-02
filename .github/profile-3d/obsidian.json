@@ -2,23 +2,35 @@
   {
     "type": "normal",
     "fileName": "profile-obsidian-dark.svg",
-    "backgroundColor": "#05070e",
-    "foregroundColor": "#e6e9f5",
-    "strongColor": "#00e5ff",
-    "weakColor": "#7d849b",
-    "radarColor": "#5e6ad2",
+    "backgroundColor": "#0a0908",
+    "foregroundColor": "#e9e1d4",
+    "strongColor": "#ff7a3d",
+    "weakColor": "#a39a8c",
+    "radarColor": "#f2b65a",
     "growingAnimation": true,
-    "contribColors": ["#151a2c", "#2b3170", "#3f4aa8", "#5e6ad2", "#00e5ff"]
+    "contribColors": [
+      "#1a1611",
+      "#4a3418",
+      "#8a5a22",
+      "#f2b65a",
+      "#ffd08a"
+    ]
   },
   {
     "type": "normal",
     "fileName": "profile-obsidian-light.svg",
-    "backgroundColor": "#eef1f8",
-    "foregroundColor": "#141a2e",
-    "strongColor": "#0e7490",
-    "weakColor": "#4b5468",
-    "radarColor": "#4f5bd5",
+    "backgroundColor": "#f6f1e8",
+    "foregroundColor": "#211a10",
+    "strongColor": "#c2410c",
+    "weakColor": "#6b6153",
+    "radarColor": "#b7791f",
     "growingAnimation": true,
-    "contribColors": ["#dfe3ef", "#c3c8f0", "#8f97e6", "#4f5bd5", "#0e7490"]
+    "contribColors": [
+      "#ece3d4",
+      "#e8c98f",
+      "#d9a050",
+      "#b7791f",
+      "#c2410c"
+    ]
   }
 ]

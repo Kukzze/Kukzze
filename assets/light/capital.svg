@@ -3,19 +3,19 @@
   <defs>
     <linearGradient id="t-border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#00994d" stop-opacity=".9"/>
-      <stop offset=".5" stop-color="#d5dbe7" stop-opacity=".6"/>
-      <stop offset="1" stop-color="#0e7490" stop-opacity=".8"/>
+      <stop offset=".5" stop-color="#e5dccd" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#c2410c" stop-opacity=".8"/>
     </linearGradient>
     <linearGradient id="t-glass" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#eef1f8"/>
+      <stop offset="1" stop-color="#f6f1e8"/>
     </linearGradient>
     <radialGradient id="t-orb" cx=".85" cy="0" r=".9">
       <stop offset="0" stop-color="#00994d" stop-opacity=".28"/>
       <stop offset="1" stop-color="#00994d" stop-opacity="0"/>
     </radialGradient>
     <pattern id="t-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#0b1020" stroke-opacity=".035"/>
+      <path d="M24 0H0V24" fill="none" stroke="#1a140c" stroke-opacity=".035"/>
     </pattern>
     <filter id="t-glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -23,11 +23,11 @@
   </defs>
   <defs>
     <linearGradient id="t-amt" gradientUnits="userSpaceOnUse" x1="236" y1="0" x2="700" y2="0">
-      <stop offset="0" stop-color="#00994d"/><stop offset=".42" stop-color="#0e7490"/>
-      <stop offset=".5" stop-color="#0b1020"/><stop offset=".58" stop-color="#0e7490"/><stop offset="1" stop-color="#00994d"/>
+      <stop offset="0" stop-color="#00994d"/><stop offset=".42" stop-color="#c2410c"/>
+      <stop offset=".5" stop-color="#15110b"/><stop offset=".58" stop-color="#c2410c"/><stop offset="1" stop-color="#00994d"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="-520 0;520 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
-    <linearGradient id="t-pig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00994d"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+    <linearGradient id="t-pig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00994d"/><stop offset="1" stop-color="#c2410c"/></linearGradient>
     <linearGradient id="t-bar" x1="0" x2="1"><stop offset="0" stop-color="#c25e00"/><stop offset="1" stop-color="#b8860b"/></linearGradient>
     <filter id="vault-glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
   </defs>
@@ -58,49 +58,49 @@
   
   <g class="drop" style="animation-delay:0.0s">
     <g class="spin">
-      <circle cx="104" cy="46" r="9" fill="#b8860b" stroke="#0b1020" stroke-opacity=".35"/>
-      <text x="104" y="50.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#eef1f8">$</text>
+      <circle cx="104" cy="46" r="9" fill="#b8860b" stroke="#15110b" stroke-opacity=".35"/>
+      <text x="104" y="50.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#f6f1e8">$</text>
     </g>
   </g>
   <g class="drop" style="animation-delay:0.9s">
     <g class="spin">
-      <circle cx="104" cy="46" r="9" fill="#b8860b" stroke="#0b1020" stroke-opacity=".35"/>
-      <text x="104" y="50.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#eef1f8">$</text>
+      <circle cx="104" cy="46" r="9" fill="#b8860b" stroke="#15110b" stroke-opacity=".35"/>
+      <text x="104" y="50.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#f6f1e8">$</text>
     </g>
   </g>
   <g class="drop" style="animation-delay:1.8s">
     <g class="spin">
-      <circle cx="104" cy="46" r="9" fill="#b8860b" stroke="#0b1020" stroke-opacity=".35"/>
-      <text x="104" y="50.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#eef1f8">$</text>
+      <circle cx="104" cy="46" r="9" fill="#b8860b" stroke="#15110b" stroke-opacity=".35"/>
+      <text x="104" y="50.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#f6f1e8">$</text>
     </g>
   </g>
   <g class="pig">
     <path d="M51 104 q-11 -3 -8 -12 q3 -7 9 -2" fill="none" stroke="url(#t-pig)" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M124 76 L135 60 L142 80 Z" fill="#ffffff" stroke="url(#t-pig)" stroke-width="2.2" stroke-linejoin="round"/>
-    <rect x="70" y="128" width="11" height="17" rx="3.5" fill="#ffffff" stroke="url(#t-pig)" stroke-width="2"/><rect x="88" y="128" width="11" height="17" rx="3.5" fill="#ffffff" stroke="url(#t-pig)" stroke-width="2"/><rect x="116" y="128" width="11" height="17" rx="3.5" fill="#ffffff" stroke="url(#t-pig)" stroke-width="2"/><rect x="134" y="128" width="11" height="17" rx="3.5" fill="#ffffff" stroke="url(#t-pig)" stroke-width="2"/>
-    <ellipse cx="103" cy="106" rx="54" ry="36" fill="#ffffff" stroke="url(#t-pig)" stroke-width="2.4"/>
-    <rect x="151" y="94" width="17" height="22" rx="7" fill="#ffffff" stroke="url(#t-pig)" stroke-width="2.2"/>
-    <circle cx="157.5" cy="102.5" r="1.8" fill="#0e7490"/><circle cx="157.5" cy="108.5" r="1.8" fill="#0e7490"/>
-    <circle cx="139" cy="94" r="3" fill="#0b1020"/>
-    <rect x="90" y="69" width="28" height="4.5" rx="2.2" fill="#0b1020" fill-opacity=".75"/>
+    <path d="M124 76 L135 60 L142 80 Z" fill="#fffdf8" stroke="url(#t-pig)" stroke-width="2.2" stroke-linejoin="round"/>
+    <rect x="70" y="128" width="11" height="17" rx="3.5" fill="#fffdf8" stroke="url(#t-pig)" stroke-width="2"/><rect x="88" y="128" width="11" height="17" rx="3.5" fill="#fffdf8" stroke="url(#t-pig)" stroke-width="2"/><rect x="116" y="128" width="11" height="17" rx="3.5" fill="#fffdf8" stroke="url(#t-pig)" stroke-width="2"/><rect x="134" y="128" width="11" height="17" rx="3.5" fill="#fffdf8" stroke="url(#t-pig)" stroke-width="2"/>
+    <ellipse cx="103" cy="106" rx="54" ry="36" fill="#fffdf8" stroke="url(#t-pig)" stroke-width="2.4"/>
+    <rect x="151" y="94" width="17" height="22" rx="7" fill="#fffdf8" stroke="url(#t-pig)" stroke-width="2.2"/>
+    <circle cx="157.5" cy="102.5" r="1.8" fill="#c2410c"/><circle cx="157.5" cy="108.5" r="1.8" fill="#c2410c"/>
+    <circle cx="139" cy="94" r="3" fill="#15110b"/>
+    <rect x="90" y="69" width="28" height="4.5" rx="2.2" fill="#15110b" fill-opacity=".75"/>
     <path d="M70 118 q20 12 46 0" fill="none" stroke="#00994d" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"/>
   </g>
   <path class="tw" style="animation-delay:0.2s" d="M76 47L77.4 50.6L81 52L77.4 53.4L76 57L74.6 53.4L71 52L74.6 50.6Z" fill="#b8860b"/><path class="tw" style="animation-delay:1.1s" d="M140 39L141.4 42.6L145 44L141.4 45.4L140 49L138.6 45.4L135 44L138.6 42.6Z" fill="#b8860b"/><path class="tw" style="animation-delay:0.6s" d="M172 71L173.4 74.6L177 76L173.4 77.4L172 81L170.6 77.4L167 76L170.6 74.6Z" fill="#b8860b"/>
 
-  <line x1="214" y1="30" x2="214" y2="150" stroke="#d5dbe7"/>
+  <line x1="214" y1="30" x2="214" y2="150" stroke="#e5dccd"/>
   <circle cx="242" cy="40" r="4" fill="#00994d"/><circle cx="242" cy="40" r="4" fill="none" stroke="#00994d" class="pulse"/>
-  <text x="256" y="44" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.5" fill="#0e7490">LIVE TREASURY · CAPITAL &amp; GRANTS SECURED</text>
-  <text x="236" y="104" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="50" font-weight="800" letter-spacing="-2" fill="url(#t-amt)">$17,030<tspan font-size="20" font-weight="600" letter-spacing="1" fill="#4b5468"> USD</tspan></text>
-  <text x="238" y="134" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#4b5468">venture grants · client payouts · ecosystem capital</text>
-  <text x="238" y="160" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12" fill="#8a93a6">Σ combined with compute credits <tspan fill="#141a2e">$27,030 USD</tspan></text>
+  <text x="256" y="44" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.5" fill="#c2410c">LIVE TREASURY · CAPITAL &amp; GRANTS SECURED</text>
+  <text x="236" y="104" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="50" font-weight="800" letter-spacing="-2" fill="url(#t-amt)">$17,030<tspan font-size="20" font-weight="600" letter-spacing="1" fill="#6b6153"> USD</tspan></text>
+  <text x="238" y="134" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#6b6153">venture grants · client payouts · ecosystem capital</text>
+  <text x="238" y="160" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12" fill="#a3998a">Σ combined with compute credits <tspan fill="#211a10">$27,030 USD</tspan></text>
 
-  <rect x="740" y="24" width="430" height="132" rx="12" fill="#ffffff" stroke="#d5dbe7"/>
+  <rect x="740" y="24" width="430" height="132" rx="12" fill="#fffdf8" stroke="#e5dccd"/>
   <rect x="740" y="38" width="3" height="104" rx="1.5" fill="#c25e00"/>
   <text x="764" y="52" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.5" fill="#c25e00">AWS CREDITS · VIA NVIDIA INCEPTION</text>
   <circle cx="1100" cy="48" r="3.5" fill="#00994d"/><circle cx="1100" cy="48" r="3.5" fill="none" stroke="#00994d" class="pulse"/>
   <text x="1146" y="52" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#00994d">ACTIVE</text>
-  <text x="764" y="94" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" letter-spacing="-.8" fill="#0b1020">$10,000<tspan font-size="15" font-weight="500" letter-spacing="0" fill="#4b5468"> USD granted</tspan></text>
-  <rect x="764" y="110" width="382" height="8" rx="4" fill="#d5dbe7"/>
+  <text x="764" y="94" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" letter-spacing="-.8" fill="#15110b">$10,000<tspan font-size="15" font-weight="500" letter-spacing="0" fill="#6b6153"> USD granted</tspan></text>
+  <rect x="764" y="110" width="382" height="8" rx="4" fill="#e5dccd"/>
   <g class="grow"><rect x="764" y="110" width="382.0" height="8" rx="4" fill="url(#t-bar)"/></g>
-  <text x="764" y="140" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#4b5468">compute credits · cloud infrastructure grant</text>
+  <text x="764" y="140" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#6b6153">compute credits · cloud infrastructure grant</text>
 </svg>

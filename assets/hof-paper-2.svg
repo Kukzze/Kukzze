@@ -3,12 +3,12 @@
   <defs>
     <linearGradient id="m-border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#a371f7" stop-opacity=".9"/>
-      <stop offset=".5" stop-color="#1a2033" stop-opacity=".6"/>
-      <stop offset="1" stop-color="#00e5ff" stop-opacity=".8"/>
+      <stop offset=".5" stop-color="#2a241c" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#ff7a3d" stop-opacity=".8"/>
     </linearGradient>
     <linearGradient id="m-glass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#10152a"/>
-      <stop offset="1" stop-color="#05070e"/>
+      <stop offset="0" stop-color="#17140f"/>
+      <stop offset="1" stop-color="#0a0908"/>
     </linearGradient>
     <radialGradient id="m-orb" cx=".85" cy="0" r=".9">
       <stop offset="0" stop-color="#a371f7" stop-opacity=".28"/>
@@ -35,19 +35,19 @@
     <rect width="92" height="24" rx="12" fill="#a371f7" fill-opacity=".16" stroke="#a371f7" stroke-opacity=".6"/>
     <text x="46" y="16.5" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#a371f7" letter-spacing="1">⑂ MERGED</text>
   </g>
-  <text x="138" y="43" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#7d849b">PaperMC/Paper · #14430 · merged 2026-10-30</text>
-  <text x="1170" y="43" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#4a5068">commit <tspan fill="#00e5ff">174574d</tspan></text>
-  <text x="30" y="92" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-.5" fill="#e6e9f5">Fix RedundantNullabilityCheck for nested types</text>
-  <text x="30" y="124" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#7d849b">Redundant @NullMarked on nested classes, records and enums went unflagged when an enclosing type was already marked.</text><text x="30" y="146" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#7d849b">The check now walks enclosing type declarations, backed by new unit tests and test data.</text>
+  <text x="138" y="43" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#a39a8c">PaperMC/Paper · #14430 · merged 2026-10-30</text>
+  <text x="1170" y="43" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#625b51">commit <tspan fill="#ff7a3d">174574d</tspan></text>
+  <text x="30" y="92" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-.5" fill="#e9e1d4">Fix RedundantNullabilityCheck for nested types</text>
+  <text x="30" y="124" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#a39a8c">Redundant @NullMarked on nested classes, records and enums went unflagged when an enclosing type was already marked.</text><text x="30" y="146" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#a39a8c">The check now walks enclosing type declarations, backed by new unit tests and test data.</text>
   <g transform="translate(30,166)">
       <rect width="44.84" height="22" rx="11" fill="#f89820" fill-opacity=".12" stroke="#f89820" stroke-opacity=".45"/>
       <text x="22.42" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#f89820">java</text>
     </g><g transform="translate(82.84,166)">
-      <rect width="85.1" height="22" rx="11" fill="#8b93ff" fill-opacity=".12" stroke="#8b93ff" stroke-opacity=".45"/>
-      <text x="42.55" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b93ff">checkstyle</text>
+      <rect width="85.1" height="22" rx="11" fill="#ffd08a" fill-opacity=".12" stroke="#ffd08a" stroke-opacity=".45"/>
+      <text x="42.55" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#ffd08a">checkstyle</text>
     </g><g transform="translate(175.94,166)">
-      <rect width="71.68" height="22" rx="11" fill="#00e5ff" fill-opacity=".12" stroke="#00e5ff" stroke-opacity=".45"/>
-      <text x="35.84" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#00e5ff">jspecify</text>
+      <rect width="71.68" height="22" rx="11" fill="#ff7a3d" fill-opacity=".12" stroke="#ff7a3d" stroke-opacity=".45"/>
+      <text x="35.84" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#ff7a3d">jspecify</text>
     </g>
-  <text x="1170" y="182" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13"><tspan fill="#00ED64">+65</tspan><tspan fill="#4a5068"> / </tspan><tspan fill="#f85149">−2</tspan><tspan fill="#4a5068"> · 3 files</tspan></text>
+  <text x="1170" y="182" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13"><tspan fill="#00ED64">+65</tspan><tspan fill="#625b51"> / </tspan><tspan fill="#f85149">−2</tspan><tspan fill="#625b51"> · 3 files</tspan></text>
 </svg>

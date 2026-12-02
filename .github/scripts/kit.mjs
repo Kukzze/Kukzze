@@ -1,4 +1,4 @@
-// Obsidian Cyber-Glass SVG component kit shared by profile READMEs.
+// Obsidian gold SVG component kit shared by profile READMEs (same palette as kukzze.vercel.app).
 // Content lives in build-assets.mjs next to this file.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -8,15 +8,15 @@ export const setOut = (dir) => { out = dir; mkdirSync(out, { recursive: true });
 
 export const THEMES = {
   dark: {
-    bg: "#05070e", panel: "#0c101d", glassTop: "#10152a", grid: "#ffffff", line: "#1a2033",
-    title: "#ffffff", text: "#e6e9f5", dim: "#7d849b", faint: "#4a5068",
-    indigo: "#5e6ad2", violet: "#8b93ff", cyan: "#00e5ff", mongo: "#00ED64", nvidia: "#76B900", yc: "#FB651E",
+    bg: "#0a0908", panel: "#12100d", glassTop: "#17140f", grid: "#ffffff", line: "#2a241c",
+    title: "#f3ede3", text: "#e9e1d4", dim: "#a39a8c", faint: "#625b51",
+    indigo: "#f2b65a", violet: "#ffd08a", cyan: "#ff7a3d", mongo: "#00ED64", nvidia: "#76B900", yc: "#FB651E",
     w3c: "#3d8fd6", lf: "#4f7cff", java: "#f89820", ts: "#3178c6", rust: "#dea584", red: "#f85149",
   },
   light: {
-    bg: "#eef1f8", panel: "#ffffff", glassTop: "#ffffff", grid: "#0b1020", line: "#d5dbe7",
-    title: "#0b1020", text: "#141a2e", dim: "#4b5468", faint: "#8a93a6",
-    indigo: "#4f5bd5", violet: "#5b63e6", cyan: "#0e7490", mongo: "#00994d", nvidia: "#4f8a00", yc: "#d9480f",
+    bg: "#f6f1e8", panel: "#fffdf8", glassTop: "#ffffff", grid: "#1a140c", line: "#e5dccd",
+    title: "#15110b", text: "#211a10", dim: "#6b6153", faint: "#a3998a",
+    indigo: "#b7791f", violet: "#a8641a", cyan: "#c2410c", mongo: "#00994d", nvidia: "#4f8a00", yc: "#d9480f",
     w3c: "#1f6fb2", lf: "#3456d8", java: "#b85c00", ts: "#3178c6", rust: "#a0522d", red: "#cf222e",
   },
 };
