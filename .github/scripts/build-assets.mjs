@@ -61,7 +61,7 @@ card({
   file: "v-kodawa.svg", w: 1200, h: 272, accent: C.text, accent2: C.violet, kicker: "STUDIO · CO-FOUNDED WITH KHUSHI", title: "Kodawa", title2: "kodawa.vercel.app",
   tagline: "Full-stack web studio: websites, web apps and digital products, crafted to the last pixel",
   status: "TAKING PROJECTS", statusColor: C.mongo,
-  bullets: ["Stores, SaaS, 3D storefronts and product sites, designed and engineered from scratch", "Packages from $149, add-ons and a live estimate · inquiries land on WhatsApp", "Lighthouse 100 on SEO and best practices · fluid GSAP + Lenis motion, zero frameworks"],
+  bullets: ["Stores, SaaS, 3D storefronts and product sites, designed and engineered from scratch", "Packages from $99, add-ons and a live estimate · inquiries land on WhatsApp", "Lighthouse 100 on SEO and best practices · fluid GSAP + Lenis motion, zero frameworks"],
   chips: [["next.js", C.text], ["react", C.ts], ["three.js", C.cyan], ["gsap", C.mongo], ["vercel", C.indigo]],
 });
 card({
