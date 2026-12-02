@@ -1,4 +1,4 @@
-<a href="https://kukzze.vercel.app/">
+<a href="https://kukzze.kodawa.dev/">
   <img src="assets/intro.svg" width="100%" alt="Daksh Rawat, aka Kukzze: engineer, founder and athlete from India. Rust by day, iron by night. Co-founder of Kodawa." />
 </a>
 
@@ -20,8 +20,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://kukzze.vercel.app/"><img src="https://img.shields.io/badge/kukzze.vercel.app-0c101d?style=flat-square&logo=googlechrome&logoColor=f2b65a" alt="My website" /></a>
-  <a href="https://kodawa.vercel.app/"><img src="https://img.shields.io/badge/kodawa.-0c101d?style=flat-square&logo=vercel&logoColor=ffffff" alt="Kodawa" /></a>
+  <a href="https://kukzze.kodawa.dev/"><img src="https://img.shields.io/badge/kukzze.kodawa.dev-0c101d?style=flat-square&logo=googlechrome&logoColor=f2b65a" alt="My website" /></a>
+  <a href="https://kodawa.dev/"><img src="https://img.shields.io/badge/kodawa.-0c101d?style=flat-square&logo=vercel&logoColor=ffffff" alt="Kodawa" /></a>
   <a href="https://www.excelmasters.in/"><img src="https://img.shields.io/badge/excelmasters.in-0c101d?style=flat-square&logo=googlechrome&logoColor=00ED64" alt="Excel Masters" /></a>
   <a href="https://chic-builder.vercel.app/"><img src="https://img.shields.io/badge/chic--builder-0c101d?style=flat-square&logo=vercel&logoColor=8b93ff" alt="Chic Builder" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder"><img src="https://img.shields.io/badge/google%20play-0c101d?style=flat-square&logo=googleplay&logoColor=00ED64" alt="Chic Builder on Google Play" /></a>
@@ -67,7 +67,7 @@
   <img src="assets/h-ventures.svg" width="100%" alt="01 — Ventures" />
 </picture>
 
-<a href="https://kodawa.vercel.app/">
+<a href="https://kodawa.dev/">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/light/v-kodawa.svg" />
   <img src="assets/v-kodawa.svg" width="100%" alt="Kodawa — full-stack web studio co-founded with Khushi: websites, web apps and digital products" />
@@ -119,9 +119,9 @@ flowchart LR
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://kodawa.vercel.app/"><b>kodawa.vercel.app</b></a></td>
+      <td><a href="https://kodawa.dev/"><b>kodawa.dev</b></a></td>
       <td><code>studio site</code></td>
-      <td><img src="https://img.shields.io/website?url=https%3A%2F%2Fkodawa.vercel.app&style=flat-square&label=%E2%97%8F&labelColor=0c101d&up_message=online&up_color=00ED64&down_message=offline&down_color=f85149" alt="uptime" /></td>
+      <td><img src="https://img.shields.io/website?url=https%3A%2F%2Fkodawa.dev&style=flat-square&label=%E2%97%8F&labelColor=0c101d&up_message=online&up_color=00ED64&down_message=offline&down_color=f85149" alt="uptime" /></td>
       <td><img src="https://img.shields.io/badge/continuous-0c101d?style=flat-square" alt="continuous" /></td>
       <td><img src="https://img.shields.io/badge/vercel-edge-0c101d?style=flat-square&logo=vercel&labelColor=0c101d&color=5e6ad2" alt="vercel" /></td>
     </tr>

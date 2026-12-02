@@ -1,4 +1,4 @@
-// Obsidian gold SVG component kit shared by profile READMEs (same palette as kukzze.vercel.app).
+// Obsidian gold SVG component kit shared by profile READMEs (same palette as kukzze.kodawa.dev).
 // Content lives in build-assets.mjs next to this file.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

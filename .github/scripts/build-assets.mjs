@@ -24,7 +24,7 @@ hero({
     [["daksh rawat", T], [" · @kukzze · co-founder @ kodawa · systems architect · india", D]],
     [[" ", D]],
     [["❯ ", G], ["systemctl status ", T], ["--ventures --packages", D]],
-    [["● ", G], ["kodawa.vercel.app     ", T], ["active (running)   ", G], ["full-stack web studio · co-founded with khushi", D]],
+    [["● ", G], ["kodawa.dev     ", T], ["active (running)   ", G], ["full-stack web studio · co-founded with khushi", D]],
     [["● ", G], ["excelmasters.in       ", T], ["active (running)   ", G], ["ast formula engine · sheetsense diagnostics", D]],
     [["● ", G], ["chic-builder.app      ", T], ["live on google play", G], [" 1rm kinematics · progressive overload", D]],
     [["● ", P], ["mongo-next-sentinel   ", T], ["v1.1.0 released    ", P], ["pool leak detector · circuit breaker", D]],
@@ -58,7 +58,7 @@ programs([
 treasury({ capital: CAPITAL_SECURED_USD, awsGranted: AWS_CREDITS_USD, awsUsed: AWS_CREDITS_USED, awsSynced: AWS_SYNCED, awsSource: AWS_CREDITS_SOURCE });
 
 card({
-  file: "v-kodawa.svg", w: 1200, h: 272, accent: C.text, accent2: C.violet, kicker: "STUDIO · CO-FOUNDED WITH KHUSHI", title: "Kodawa", title2: "kodawa.vercel.app",
+  file: "v-kodawa.svg", w: 1200, h: 272, accent: C.text, accent2: C.violet, kicker: "STUDIO · CO-FOUNDED WITH KHUSHI", title: "Kodawa", title2: "kodawa.dev",
   tagline: "Full-stack web studio: websites, web apps and digital products, crafted to the last pixel",
   status: "TAKING PROJECTS", statusColor: C.mongo,
   bullets: ["Stores, SaaS, 3D storefronts and product sites, designed and engineered from scratch", "Packages from $99, add-ons and a live estimate · inquiries land on WhatsApp", "Lighthouse 100 on SEO and best practices · fluid GSAP + Lenis motion, zero frameworks"],
