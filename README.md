@@ -16,6 +16,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://kukzze.vercel.app/"><img src="https://img.shields.io/badge/kukzze.vercel.app-0c101d?style=flat-square&logo=googlechrome&logoColor=f2b65a" alt="My website" /></a>
   <a href="https://kodawa.vercel.app/"><img src="https://img.shields.io/badge/kodawa.-0c101d?style=flat-square&logo=vercel&logoColor=ffffff" alt="Kodawa" /></a>
   <a href="https://www.excelmasters.in/"><img src="https://img.shields.io/badge/excelmasters.in-0c101d?style=flat-square&logo=googlechrome&logoColor=00ED64" alt="Excel Masters" /></a>
   <a href="https://chic-builder.vercel.app/"><img src="https://img.shields.io/badge/chic--builder-0c101d?style=flat-square&logo=vercel&logoColor=8b93ff" alt="Chic Builder" /></a>
