@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-label="Kodawa — Full-stack web studio: websites, web apps and digital products, crafted to the last pixel">
-  <title>Kodawa — Full-stack web studio: websites, web apps and digital products, crafted to the last pixel</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-label="Kodawa · Full-stack web studio: websites, web apps and digital products, designed and built from scratch">
+  <title>Kodawa · Full-stack web studio: websites, web apps and digital products, designed and built from scratch</title>
   <defs>
     <linearGradient id="vkodawasvg-border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#211a10" stop-opacity=".9"/>
@@ -37,9 +37,9 @@
   <circle cx="1050.775" cy="36" r="4" fill="none" stroke="#00994d" class="pulse"/>
   <text x="1170" y="40" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#00994d">TAKING PROJECTS</text>
   <text x="30" y="80" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-.6" fill="#211a10">Kodawa<tspan fill="#6b6153" font-weight="400" font-size="18"> kodawa.dev</tspan></text>
-  <text x="30" y="110" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#6b6153">Full-stack web studio: websites, web apps and digital products, crafted to the last pixel</text>
+  <text x="30" y="110" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#6b6153">Full-stack web studio: websites, web apps and digital products, designed and built from scratch</text>
   <line x1="30" y1="128" x2="1170" y2="128" stroke="#e5dccd"/>
-  <text x="30" y="152" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>Stores, SaaS, 3D storefronts and product sites, designed and engineered from scratch</text><text x="30" y="177" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>Packages from $99, add-ons and a live estimate · inquiries land on WhatsApp</text><text x="30" y="202" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>Lighthouse 100 on SEO and best practices · fluid GSAP + Lenis motion, zero frameworks</text>
+  <text x="30" y="152" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>Websites from $99, web apps from $899, monthly care from $19 · a live price estimate on the site</text><text x="30" y="177" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>20 concept landing pages, each built around one effect: WebGL, Three.js, CSS 3D and SVG filters</text><text x="30" y="202" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#211a10" fill-opacity=".86"><tspan fill="#211a10">▸ </tspan>Lighthouse 100 on accessibility, best practices and SEO · plain HTML, CSS and JS with GSAP and Lenis</text>
   <g transform="translate(30,226)">
       <rect width="64.97" height="22" rx="11" fill="#211a10" fill-opacity=".12" stroke="#211a10" stroke-opacity=".45"/>
       <text x="32.485" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#211a10">next.js</text>
@@ -50,9 +50,12 @@
       <rect width="71.68" height="22" rx="11" fill="#c2410c" fill-opacity=".12" stroke="#c2410c" stroke-opacity=".45"/>
       <text x="35.84" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#c2410c">three.js</text>
     </g><g transform="translate(242.2,226)">
+      <rect width="51.55" height="22" rx="11" fill="#a8641a" fill-opacity=".12" stroke="#a8641a" stroke-opacity=".45"/>
+      <text x="25.775" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a8641a">webgl</text>
+    </g><g transform="translate(301.75,226)">
       <rect width="44.84" height="22" rx="11" fill="#00994d" fill-opacity=".12" stroke="#00994d" stroke-opacity=".45"/>
       <text x="22.42" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#00994d">gsap</text>
-    </g><g transform="translate(295.03999999999996,226)">
+    </g><g transform="translate(354.59000000000003,226)">
       <rect width="58.26" height="22" rx="11" fill="#b7791f" fill-opacity=".12" stroke="#b7791f" stroke-opacity=".45"/>
       <text x="29.13" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#b7791f">vercel</text>
     </g>

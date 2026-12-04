@@ -142,14 +142,16 @@ const renderTelemetry = (C) => {
   const W = 1200, H = 520;
   let body = "";
   const tw = (W - 60 - 5 * 12) / 6;
+  // The entry animation sets `transform`, which would replace a translate on the same element, so the
+  // position lives on an outer group.
   tiles.forEach(([v, label], i) => {
     const x = 30 + i * (tw + 12);
-    body += `<g class="f" style="animation-delay:${(0.15 + i * 0.08).toFixed(2)}s" transform="translate(${x.toFixed(1)},64)">
+    body += `<g transform="translate(${x.toFixed(1)},64)"><g class="f" style="animation-delay:${(0.15 + i * 0.08).toFixed(2)}s">
     <rect width="${tw.toFixed(1)}" height="86" rx="10" fill="${C.panel}" stroke="${C.line}"/>
     <rect width="3" height="34" y="14" rx="1.5" fill="${i % 2 ? C.cyan : C.indigo}"/>
     <text x="16" y="44" font-family="${SANS}" font-size="30" font-weight="700" letter-spacing="-.8" fill="${C.title}">${esc(v)}</text>
     <text x="16" y="70" font-family="${MONO}" font-size="10.5" fill="${C.dim}">${esc(label)}</text>
-  </g>`;
+  </g></g>`;
   });
 
   let lx = 30;

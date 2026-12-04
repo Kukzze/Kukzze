@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="270" viewBox="0 0 590 270" role="img" aria-label="formula-core — Zero-dependency spreadsheet formula engine">
-  <title>formula-core — Zero-dependency spreadsheet formula engine</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="270" viewBox="0 0 590 270" role="img" aria-label="formula-core · Zero-dependency spreadsheet formula engine">
+  <title>formula-core · Zero-dependency spreadsheet formula engine</title>
   <defs>
     <linearGradient id="pformulacoresvg-border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffd08a" stop-opacity=".9"/>
@@ -39,7 +39,7 @@
   <text x="30" y="80" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-.6" fill="#e9e1d4">formula-core</text>
   <text x="30" y="110" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#a39a8c">Zero-dependency spreadsheet formula engine</text>
   <line x1="30" y1="128" x2="560" y2="128" stroke="#2a241c"/>
-  <text x="30" y="152" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4" fill-opacity=".86"><tspan fill="#ffd08a">▸ </tspan>Tokenizer → AST with operator-precedence parsing</text><text x="30" y="177" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4" fill-opacity=".86"><tspan fill="#ffd08a">▸ </tspan>Math, logical, lookup, text &amp; array evaluation</text><text x="30" y="202" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4" fill-opacity=".86"><tspan fill="#ffd08a">▸ </tspan>Deterministic output, so no hallucinated math</text>
+  <text x="30" y="152" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4" fill-opacity=".86"><tspan fill="#ffd08a">▸ </tspan>Tokenizer → AST with operator-precedence parsing</text><text x="30" y="177" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4" fill-opacity=".86"><tspan fill="#ffd08a">▸ </tspan>Math, logical, lookup, text &amp; array evaluation</text><text x="30" y="202" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4" fill-opacity=".86"><tspan fill="#ffd08a">▸ </tspan>Deterministic: the same input gives the same result</text>
   <g transform="translate(30,224)">
       <rect width="85.1" height="22" rx="11" fill="#3178c6" fill-opacity=".12" stroke="#3178c6" stroke-opacity=".45"/>
       <text x="42.55" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#3178c6">typescript</text>

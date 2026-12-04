@@ -11,13 +11,13 @@ export const THEMES = {
     bg: "#0a0908", panel: "#12100d", glassTop: "#17140f", grid: "#ffffff", line: "#2a241c",
     title: "#f3ede3", text: "#e9e1d4", dim: "#a39a8c", faint: "#625b51",
     indigo: "#f2b65a", violet: "#ffd08a", cyan: "#ff7a3d", mongo: "#00ED64", nvidia: "#76B900", yc: "#FB651E",
-    w3c: "#3d8fd6", lf: "#4f7cff", java: "#f89820", ts: "#3178c6", rust: "#dea584", red: "#f85149",
+    w3c: "#3d8fd6", lf: "#4f7cff", java: "#f89820", ts: "#3178c6", rust: "#dea584", red: "#f85149", merged: "#a371f7",
   },
   light: {
     bg: "#f6f1e8", panel: "#fffdf8", glassTop: "#ffffff", grid: "#1a140c", line: "#e5dccd",
     title: "#15110b", text: "#211a10", dim: "#6b6153", faint: "#a3998a",
     indigo: "#b7791f", violet: "#a8641a", cyan: "#c2410c", mongo: "#00994d", nvidia: "#4f8a00", yc: "#d9480f",
-    w3c: "#1f6fb2", lf: "#3456d8", java: "#b85c00", ts: "#3178c6", rust: "#a0522d", red: "#cf222e",
+    w3c: "#1f6fb2", lf: "#3456d8", java: "#b85c00", ts: "#3178c6", rust: "#a0522d", red: "#cf222e", merged: "#8250df",
   },
 };
 // Mutable palette read by every component; setTheme swaps it in place.
@@ -94,8 +94,18 @@ export const write = (name, content) => writeFileSync(join(out, name), content);
 
 // ─── Hero: terminal boot HUD ─────────────────────────────────────────────
 // lines: array of [text, color][] segments, revealed one after another.
-export const hero = ({ name, subtitle, host, uplink, lines, statusText = "all systems nominal", nameGradient = [C.title, C.violet, C.cyan], file = "hero.svg" }) => {
-  const W = 1200, id = "h";
+// Status rows (● name, state, note) are padded into shared columns, so the source can skip manual padding.
+const isRow = (l) => l.length === 4 && l[0][0] === "● ";
+const alignRows = (lines) => {
+  const rows = lines.filter(isRow);
+  if (!rows.length) return lines;
+  const w1 = Math.max(...rows.map((l) => l[1][0].trim().length)) + 2;
+  const w2 = Math.max(...rows.map((l) => l[2][0].trim().length)) + 2;
+  return lines.map((l) => (isRow(l) ? [l[0], [l[1][0].trim().padEnd(w1), l[1][1]], [l[2][0].trim().padEnd(w2), l[2][1]], [l[3][0].trim(), l[3][1]]] : l));
+};
+
+export const hero = ({ name, subtitle, host, uplink, lines: raw, statusText = "all systems nominal", nameGradient = [C.title, C.violet, C.cyan], file = "hero.svg" }) => {
+  const W = 1200, id = "h", lines = alignRows(raw);
   const x0 = 40, y0 = 196, lh = 23, fs = 14.5, step = 0.32;
   const H = y0 + lines.length * lh + 34;
   let body = "", css = "";
@@ -138,7 +148,7 @@ export const hero = ({ name, subtitle, host, uplink, lines, statusText = "all sy
 
   ${body}
   <text class="cur" x="${x0}" y="${cursorY}" font-family="${MONO}" font-size="${fs}"><tspan fill="${C.mongo}">❯ </tspan><tspan fill="${C.text}">▍</tspan></text>`;
-  write(file, svg(W, H, content, `${name} — ${subtitle}`));
+  write(file, svg(W, H, content, `${name} · ${subtitle}`));
 };
 
 // ─── Section header ──────────────────────────────────────────────────────
@@ -191,13 +201,67 @@ export const card = ({ file, w = 590, h = 270, accent, accent2 = C.cyan, kicker,
   <line x1="30" y1="128" x2="${w - 30}" y2="128" stroke="${C.line}"/>
   ${bl}
   ${chipRow(30, h - 46, chips)}`;
-  write(file, svg(w, h, content, `${title} — ${tagline}`));
+  write(file, svg(w, h, content, `${title} · ${tagline}`));
+};
+
+// ─── Preview tiles: one linked image per concept page ────────────────────
+// Tiles sit side by side in the README with no whitespace between them; the transparent
+// inset around each frame makes the gutter, so a row of tiles always adds up to 100%.
+const TILE = { W: 400, inset: 5, pad: 13 };
+TILE.pw = TILE.W - 2 * (TILE.inset + TILE.pad);
+TILE.ph = Math.round((TILE.pw * 9) / 16);
+TILE.cap = TILE.inset + TILE.pad + TILE.ph;
+TILE.H = TILE.cap + 94;
+
+const tileFrame = (id) => {
+  const { W, H, inset } = TILE;
+  const box = `x="${inset + 0.5}" y="${inset + 0.5}" width="${W - 2 * inset - 1}" height="${H - 2 * inset - 1}" rx="13"`;
+  return `<rect ${box} fill="url(#${id}-glass)"/><rect ${box} fill="url(#${id}-orb)"/><rect ${box} fill="none" stroke="url(#${id}-border)"/>`;
+};
+
+const tileCaption = (head, sub) => {
+  const { W, inset, pad, cap } = TILE;
+  const x = inset + pad;
+  return `<text x="${x}" y="${cap + 41}" font-family="${SANS}" font-size="28" font-weight="700" letter-spacing="-.5" fill="${C.title}">${esc(head)}</text>
+  <text x="${W - x}" y="${cap + 41}" text-anchor="end" font-family="${SANS}" font-size="26" fill="${C.indigo}">↗</text>
+  <text x="${x}" y="${cap + 73}" font-family="${MONO}" font-size="17" letter-spacing=".8" fill="${C.dim}">${esc(sub.toUpperCase())}</text>`;
+};
+
+// poster: data URI of a 16:9 poster frame. effect: the one effect the page is built around.
+export const previewTile = ({ file, poster, effect, name, kind }) => {
+  const { W, H, inset, pad, pw, ph } = TILE, id = "t", x = inset + pad;
+  const content = `${defs(id, C.indigo, C.cyan)}
+  ${tileFrame(id)}
+  <clipPath id="${id}-c"><rect x="${x}" y="${x}" width="${pw}" height="${ph}" rx="8"/></clipPath>
+  <image href="${poster}" x="${x}" y="${x}" width="${pw}" height="${ph}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id}-c)"/>
+  <rect x="${x + 0.5}" y="${x + 0.5}" width="${pw - 1}" height="${ph - 1}" rx="7.5" fill="none" stroke="${C.title}" stroke-opacity=".12"/>
+  ${tileCaption(effect, kind)}`;
+  write(file, svg(W, H, content, `${name}: ${effect.toLowerCase()} effect, concept landing page for a ${kind.toLowerCase()}`));
+};
+
+// The last tile: every page as a swatch in its own accent colour, linking to the full list.
+export const previewMore = ({ file, accents, shown, head, sub }) => {
+  const { W, H, inset, pad, pw, ph } = TILE, id = "t", x = inset + pad;
+  const cols = 5, rows = Math.ceil(accents.length / cols), g = 10;
+  const sw = (pw - 2 * 22 - (cols - 1) * g) / cols, sh = (ph - 2 * 20 - (rows - 1) * g) / rows;
+  let cells = "";
+  accents.forEach((c, i) => {
+    const cx = x + 22 + (i % cols) * (sw + g), cy = x + 20 + Math.floor(i / cols) * (sh + g);
+    const on = shown.includes(i);
+    cells += `<rect x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" width="${sw.toFixed(1)}" height="${sh.toFixed(1)}" rx="6" fill="${c}"${on ? "" : ` fill-opacity=".9"`} stroke="${on ? C.title : C.line}" stroke-opacity="${on ? ".9" : ".6"}"${on ? ` stroke-width="2"` : ""}/>`;
+  });
+  const content = `${defs(id, C.indigo, C.cyan)}
+  ${tileFrame(id)}
+  <rect x="${x}" y="${x}" width="${pw}" height="${ph}" rx="8" fill="${C.panel}" stroke="${C.line}"/>
+  ${cells}
+  ${tileCaption(head, sub)}`;
+  write(file, svg(W, H, content, `${head}: ${sub}`));
 };
 
 // ─── Merged upstream PR card ─────────────────────────────────────────────
 export const mergedCard = ({ file, repo, number, mergedOn, commit, title, description, chips, additions, deletions, files }) => {
-  const W = 1200, H = 210, id = "m", A = "#a371f7";
-  const content = `${defs(id, A, C.cyan)}${baseStyle}
+  const W = 1200, H = 210, id = "m", A = C.merged;
+  const content = `${defs(id, C.indigo, C.cyan)}${baseStyle}
   ${frame(id, W, H)}
   <g transform="translate(30,26)">
     <rect width="92" height="24" rx="12" fill="${A}" fill-opacity=".16" stroke="${A}" stroke-opacity=".6"/>
