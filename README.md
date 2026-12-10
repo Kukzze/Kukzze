@@ -47,6 +47,7 @@
 <p align="center"><a
   href="https://www.excelmasters.in/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/v-excelmasters.svg" /><img src="assets/v-excelmasters.svg" width="49%" alt="Excel Masters: Excel learning arena in the browser with 579 formula levels, 520 shortcuts and 189 charts" /></picture></a>&nbsp;<a
   href="https://chic-builder.kodawa.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/v-chicbuilder.svg" /><img src="assets/v-chicbuilder.svg" width="49%" alt="Chic Builder: workout tracker and ranked fitness app, live on Google Play" /></picture></a></p>
+<p align="right"><sub><a href="https://kodawa.dev/projects/chic">Chic Builder case study</a></sub></p>
 
 <details>
 <summary><b>⟢ Architecture: how Excel Masters keeps formula execution deterministic</b> <sub>(click to expand)</sub></summary>
@@ -93,6 +94,7 @@ flowchart LR
   <img src="assets/p-neonveil.svg" width="100%" alt="Neon Veil v1.3.0: cyberpunk parkour action game in Rust and Bevy, with co-op" />
 </picture>
 </a>
+<p align="right"><sub><a href="https://kodawa.dev/projects/neonveil">Neon Veil case study</a></sub></p>
 
 <a href="https://github.com/Kukzze/next-move">
 <picture>
@@ -100,6 +102,7 @@ flowchart LR
   <img src="assets/p-nextmove.svg" width="100%" alt="Next Move v1.0.0: chess analysis for Windows with native Stockfish 19, Syzygy endgame tablebases and full game review" />
 </picture>
 </a>
+<p align="right"><sub><a href="https://kodawa.dev/projects/nextmove">Next Move case study</a></sub></p>
 
 <a href="https://github.com/Kukzze/mongo-next-sentinel">
 <picture>
