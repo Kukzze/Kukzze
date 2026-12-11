@@ -27,55 +27,55 @@
   <rect x=".5" y=".5" width="1199" height="423" rx="14" fill="none" stroke="url(#bd)"/>
   <circle cx="36" cy="35" r="4" fill="#00ED64"/><circle cx="36" cy="35" r="4" fill="none" stroke="#00ED64" class="pulse"/>
   <text x="50" y="39" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.5" fill="#ff7a3d">SHIPPING LOG · @KUKZZE</text>
-  <text x="1170" y="39" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#625b51">synced 2026-12-10 14:21 UTC · github graphql</text>
+  <text x="1170" y="39" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="11" fill="#625b51">synced 2026-12-11 09:10 UTC · github graphql</text>
   <text x="30" y="80" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="14"><tspan fill="#00ED64">❯ </tspan><tspan fill="#e9e1d4">git log </tspan><tspan fill="#a39a8c">--all-repos --author=kukzze -n 8</tspan></text><g class="f" style="animation-delay:0.30s">
-    <text x="30" y="108" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">d8a525d</text>
-    <text x="112" y="108" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec  3</text>
-    <circle cx="186" cy="103.5" r="4.5" fill="#E22837"/>
-    <text x="198" y="108" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">oasis-smp</text>
-    <text x="396" y="108" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">chore: ignore local graph output</text>
+    <text x="30" y="108" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">a951331</text>
+    <text x="112" y="108" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec 10</text>
+    <circle cx="186" cy="103.5" r="4.5" fill="#dea584"/>
+    <text x="198" y="108" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">neon-veil</text>
+    <text x="396" y="108" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: link the case study on kodawa.dev</text>
   </g><g class="f" style="animation-delay:0.42s">
-    <text x="30" y="138" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">e1e35e3</text>
-    <text x="112" y="138" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec  3</text>
-    <circle cx="186" cy="133.5" r="4.5" fill="#E22837"/>
-    <text x="198" y="138" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">oasis-smp</text>
-    <text x="396" y="138" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: use a wider monster preview</text>
+    <text x="30" y="138" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">07ee905</text>
+    <text x="112" y="138" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec 10</text>
+    <circle cx="186" cy="133.5" r="4.5" fill="#f1e05a"/>
+    <text x="198" y="138" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">next-move</text>
+    <text x="396" y="138" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: link the case study on kodawa.dev</text>
   </g><g class="f" style="animation-delay:0.54s">
-    <text x="30" y="168" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">363da86</text>
+    <text x="30" y="168" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">d8a525d</text>
     <text x="112" y="168" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec  3</text>
     <circle cx="186" cy="163.5" r="4.5" fill="#E22837"/>
     <text x="198" y="168" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">oasis-smp</text>
-    <text x="396" y="168" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">feat: drop mob voice sounds from the resource pack</text>
+    <text x="396" y="168" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">chore: ignore local graph output</text>
   </g><g class="f" style="animation-delay:0.66s">
-    <text x="30" y="198" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">aad76b9</text>
+    <text x="30" y="198" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">e1e35e3</text>
     <text x="112" y="198" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec  3</text>
     <circle cx="186" cy="193.5" r="4.5" fill="#E22837"/>
     <text x="198" y="198" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">oasis-smp</text>
-    <text x="396" y="198" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: add gallery images</text>
+    <text x="396" y="198" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: use a wider monster preview</text>
   </g><g class="f" style="animation-delay:0.78s">
-    <text x="30" y="228" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">62934d5</text>
+    <text x="30" y="228" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">363da86</text>
     <text x="112" y="228" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec  3</text>
     <circle cx="186" cy="223.5" r="4.5" fill="#E22837"/>
     <text x="198" y="228" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">oasis-smp</text>
-    <text x="396" y="228" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: rename project to Oasis SMP</text>
+    <text x="396" y="228" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">feat: drop mob voice sounds from the resource pack</text>
   </g><g class="f" style="animation-delay:0.90s">
-    <text x="30" y="258" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">e7a6d53</text>
+    <text x="30" y="258" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">aad76b9</text>
     <text x="112" y="258" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec  3</text>
     <circle cx="186" cy="253.5" r="4.5" fill="#E22837"/>
     <text x="198" y="258" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">oasis-smp</text>
-    <text x="396" y="258" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">feat: add VoidSMP plugins, datapacks and resource pack</text>
+    <text x="396" y="258" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: add gallery images</text>
   </g><g class="f" style="animation-delay:1.02s">
-    <text x="30" y="288" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">faf50ae</text>
-    <text x="112" y="288" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Nov 29</text>
-    <circle cx="186" cy="283.5" r="4.5" fill="#f1e05a"/>
-    <text x="198" y="288" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">next-move</text>
-    <text x="396" y="288" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: add robots.txt and sitemap for the website</text>
+    <text x="30" y="288" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">62934d5</text>
+    <text x="112" y="288" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec  3</text>
+    <circle cx="186" cy="283.5" r="4.5" fill="#E22837"/>
+    <text x="198" y="288" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">oasis-smp</text>
+    <text x="396" y="288" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: rename project to Oasis SMP</text>
   </g><g class="f" style="animation-delay:1.14s">
-    <text x="30" y="318" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">c4a3d97</text>
-    <text x="112" y="318" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Nov 29</text>
-    <circle cx="186" cy="313.5" r="4.5" fill="#f1e05a"/>
-    <text x="198" y="318" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">next-move</text>
-    <text x="396" y="318" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">docs: add project website</text>
+    <text x="30" y="318" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ff7a3d">e7a6d53</text>
+    <text x="112" y="318" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#625b51" xml:space="preserve">Dec  3</text>
+    <circle cx="186" cy="313.5" r="4.5" fill="#E22837"/>
+    <text x="198" y="318" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffd08a">oasis-smp</text>
+    <text x="396" y="318" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#e9e1d4">feat: add VoidSMP plugins, datapacks and resource pack</text>
   </g><line x1="30" y1="364" x2="1170" y2="364" stroke="#2a241c" stroke-dasharray="2 6"/>
   <text x="30" y="390" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.5" fill="#625b51">LATEST RELEASES</text><g transform="translate(180,375)"><rect width="140.4" height="22" rx="11" fill="#00ED64" fill-opacity=".1" stroke="#00ED64" stroke-opacity=".45"/><text x="70.2" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12" fill="#00ED64">oasis-smp v1.0.0</text></g><g transform="translate(330.4,375)"><rect width="199.60000000000002" height="22" rx="11" fill="#00ED64" fill-opacity=".1" stroke="#00ED64" stroke-opacity=".45"/><text x="99.80000000000001" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12" fill="#00ED64">voidsmp-resourcepack v13</text></g><g transform="translate(540,375)"><rect width="140.4" height="22" rx="11" fill="#00ED64" fill-opacity=".1" stroke="#00ED64" stroke-opacity=".45"/><text x="70.2" y="15" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="12" fill="#00ED64">next-move v1.0.0</text></g><text class="cur" x="1170" y="390" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="14" fill="#e9e1d4">▍</text>
 </svg>
