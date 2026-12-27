@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths: [".github/pond/**", ".github/scripts/pond.mjs", ".github/scripts/profile.mjs", ".github/workflows/pond.yml"]
 
-# The other jobs commit to main as well; queue them so pushes never race.
+# The numbers for the portfolio commit to main as well; queue them so pushes never race.
 concurrency:
   group: profile-main-commits
   cancel-in-progress: false
