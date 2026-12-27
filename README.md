@@ -1,108 +1,87 @@
 <a href="https://kukzze.kodawa.dev/">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/light/nameplate.svg" />
-    <img src="assets/nameplate.svg" width="100%" alt="Daksh Rawat (Kukzze). Rust by day, iron by night. Visit my portfolio." />
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/pond-phone-still.svg" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/pond-still.svg" />
+    <source media="(max-width: 900px)" srcset="assets/pond-phone.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/pond-day.svg" />
+    <img src="assets/pond.svg" width="100%" alt="Hi, I'm Daksh. Rust by day, iron by night. A koi pond with a lily pad for every project that merged my code and a koi for every project I made." />
   </picture>
 </a>
 
-<p align="center">
-  <strong><a href="https://kukzze.kodawa.dev/">Portfolio</a>&nbsp; · &nbsp;<a href="https://kodawa.dev/">Kodawa Studio</a>&nbsp; · &nbsp;<a href="mailto:kukzze@excelmasters.in">Email</a></strong>
+<p align="center"><sub>Every lily pad is a project that merged my code. Every koi is something I made. The folded leaves are still in review.</sub></p>
+
+I'm a full-stack developer and athlete from India. [Khushi](https://khushi.kodawa.dev/) and I run [Kodawa](https://kodawa.dev/), a small web studio in Noida. Outside of that I make open-source tools and games, mostly in Rust, TypeScript and Java, and send fixes to projects I like. Between sets I log my lifts in [Chic Builder](https://chic-builder.kodawa.dev/). I made that too.
+
+<p>
+  <a href="https://kukzze.kodawa.dev/"><img src="assets/tags/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://kodawa.dev/"><img src="assets/tags/kodawa.svg" alt="Kodawa" /></a>
+  <a href="https://www.linkedin.com/in/kukzze/"><img src="assets/tags/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:kukzze@excelmasters.in"><img src="assets/tags/email.svg" alt="Email" /></a>
 </p>
 
-I'm Daksh, a full-stack engineer and athlete from India. [Khushi](https://khushi.kodawa.dev/) and I run [Kodawa](https://kodawa.dev/), a web studio in Noida. Between sets, I log my lifts in [Chic Builder](https://chic-builder.kodawa.dev/), the app I built for the gym.
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/titles/made-day.svg" /><img src="assets/titles/made.svg" alt="Open source I've made" /></picture></h3>
 
-### From the studio
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/git-pond-still.svg" /><img src="assets/koi/git-pond.svg" width="72" align="left" alt="" /></picture>git-pond](https://github.com/Kukzze/git-pond)** shows your Git repo as a live koi pond, so you can see what every command really did. [Watch it in the browser](https://kukzze.github.io/git-pond/)<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/next-move-still.svg" /><img src="assets/koi/next-move.svg" width="72" align="left" alt="" /></picture>Next Move](https://github.com/Koda-wa/next-move)** is chess analysis for Windows with Stockfish 19 built in. Paste a game and see where it turned. [Download](https://github.com/Koda-wa/next-move/releases/latest)<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/neon-veil-still.svg" /><img src="assets/koi/neon-veil.svg" width="72" align="left" alt="" /></picture>Neon Veil](https://github.com/Kukzze/neon-veil)** is parkour and katanas in a rainy neon city, alone or with friends. Written in Rust with Bevy. [Download](https://github.com/Kukzze/neon-veil/releases/latest)<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/mongo-next-sentinel-still.svg" /><img src="assets/koi/mongo-next-sentinel.svg" width="72" align="left" alt="" /></picture>mongo-next-sentinel](https://github.com/Kukzze/mongo-next-sentinel)** warns you when your Next.js app takes a MongoDB connection and forgets to give it back.<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/astrarium-still.svg" /><img src="assets/koi/astrarium.svg" width="72" align="left" alt="" /></picture>Astrarium](https://github.com/Kukzze/astrarium)** is a RuneLite side panel that shows what your Old School RuneScape account is ready for next.<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/grotesque-solar-blasts-still.svg" /><img src="assets/koi/grotesque-solar-blasts.svg" width="72" align="left" alt="" /></picture>Grotesque Solar Blasts](https://github.com/Kukzze/grotesque-solar-blasts)** swaps a RuneScape boss's falling rocks for beams of sunlight. Looks only.<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/oasis-smp-still.svg" /><img src="assets/koi/oasis-smp.svg" width="72" align="left" alt="" /></picture>Oasis SMP](https://github.com/Kukzze/oasis-smp)** has the plugins and the resource pack of the Gamer's Oasis Minecraft server. Yes, there are tanks.<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/voidsmp-resourcepack-still.svg" /><img src="assets/koi/voidsmp-resourcepack.svg" width="72" align="left" alt="" /></picture>VoidSMP pack](https://github.com/Kukzze/voidsmp-resourcepack)** has weapon and mob textures for another Minecraft server.<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/formula-core-still.svg" /><img src="assets/koi/formula-core.svg" width="72" align="left" alt="" /></picture>formula-core](https://github.com/ExcelMasters-in/formula-core)** turns a spreadsheet formula into a syntax tree. Made alongside Excel Masters.<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/chic-core-still.svg" /><img src="assets/koi/chic-core.svg" width="72" align="left" alt="" /></picture>chic-core](https://github.com/ChicBuilder/chic-core)** does the gym maths: one-rep max, rep speed and rest times.<br clear="left" />
+**[<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/koi/chic-bot-service-still.svg" /><img src="assets/koi/chic-bot-service.svg" width="72" align="left" alt="" /></picture>chic-bot-service](https://github.com/Kukzze/chic-bot-service)** is the bot in our Chic Builder Discord. It says welcome and keeps track of levels.<br clear="left" />
 
-<a href="https://kodawa.dev/previews/saaral/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/common-ground-still.webp" />
-    <img src="assets/common-ground.webp" width="100%" alt="Common Ground, a 3D architectural concept. Two homes rise around a shared gym and gaming room at dusk." />
-  </picture>
-</a>
+First pull request ever? [git-pond](https://github.com/Kukzze/git-pond/issues) and [Next Move](https://github.com/Koda-wa/next-move/issues) have small issues that are good to start with.
 
-**[Common Ground](https://kodawa.dev/previews/saaral/)** started with a question: what if two neighbours shared a powerlifting gym? Scroll to build both homes, then step inside and look around.
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/titles/merged-day.svg" /><img src="assets/titles/merged.svg" alt="Merged into other projects" /></picture></h3>
 
-<a href="https://kodawa.dev/previews/halden/"><img src="assets/watch.webp" width="33%" alt="Break the glass on a Halden watch" /></a><a href="https://kodawa.dev/previews/atelierkei/"><img src="assets/keyboard.webp" width="33%" alt="Take apart the Atelier Kei mechanical keyboard" /></a><a href="https://kodawa.dev/previews/groove/"><img src="assets/vinyl.webp" width="33%" alt="Scratch a record at Needle Drop" /></a>
+<!-- merged -->
 
-[Shatter glass](https://kodawa.dev/previews/halden/) · [Take apart a keyboard](https://kodawa.dev/previews/atelierkei/) · [Scratch a record](https://kodawa.dev/previews/groove/) · **[All 21 concepts ↗](https://kodawa.dev/previews)**
+11 so far. Thank you to every maintainer who took the time to review them.
 
-### Software I build
+**[<img src="assets/marks/pad.svg" width="22" alt="" />Paper](https://github.com/PaperMC/Paper)**: Javadoc with inline tags passes the alignment check [#14427](https://github.com/PaperMC/Paper/pull/14427), the build spots redundant `@NullMarked` annotations on nested types [#14430](https://github.com/PaperMC/Paper/pull/14430)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />MDN](https://github.com/mdn/content)**: the docs explain that agent clusters are keyed by origin by default [#46305](https://github.com/mdn/content/pull/46305)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />Smooth](https://github.com/fursonek/smooth)**: calendar events from other time zones show up at the right time [#108](https://github.com/fursonek/smooth/pull/108)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />JDA](https://github.com/discord-jda/JDA)**: a message you are about to send can tell you its channel, with `getChannel()` [#3162](https://github.com/discord-jda/JDA/pull/3162)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />Quest Helper](https://github.com/Zoinkwiz/quest-helper)**: any valid crossbow counts for the Karamja grapple shortcut [#2875](https://github.com/Zoinkwiz/quest-helper/pull/2875)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />birthday-bloom](https://github.com/naborajs/birthday-bloom)**: emojis and Hindi or Bengali letters stay whole while a wish types itself [#115](https://github.com/naborajs/birthday-bloom/pull/115)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />Assembly](https://github.com/anubhab7105/Assembly)**: the threat model and the demo script match what the code really does [#231](https://github.com/anubhab7105/Assembly/pull/231)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />OSdc-wa](https://github.com/Karvy-Singh/OSdc-wa)**: messages pinned before the bridge joined can be unpinned too [#32](https://github.com/Karvy-Singh/OSdc-wa/pull/32), edits to captions and files sync both ways between WhatsApp and Discord [#30](https://github.com/Karvy-Singh/OSdc-wa/pull/30)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />URLias](https://github.com/SohamKukreti/URLias)**: one codebase for Chrome and Firefox [#34](https://github.com/SohamKukreti/URLias/pull/34)
 
-**[Next Move](https://github.com/Kukzze/next-move)** runs Stockfish 19 locally on Windows. Pick a position, compare five lines or review a whole game. [Download](https://github.com/Kukzze/next-move/releases/latest) · [Case study](https://kodawa.dev/projects/nextmove)
+<!-- /merged -->
 
-**[Excel Masters](https://www.excelmasters.in/)** teaches spreadsheets with 579 formula levels. The [formula engine](https://github.com/ExcelMasters-in/formula-core) parses each answer and evaluates it against the cells in the exercise.
+<!-- waiting -->
 
-**[Chic Builder](https://chic-builder.kodawa.dev/)** keeps your workout plan, rest timer and training log on your phone. No signal required. [Android](https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder) · [Training calculations](https://github.com/ChicBuilder/chic-core)
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/titles/waiting-day.svg" /><img src="assets/titles/waiting.svg" alt="Waiting for review" /></picture></h3>
 
-**[Neon Veil](https://github.com/Kukzze/neon-veil)** is a co-op parkour game I wrote in Rust with Bevy. [Explore the city](https://kodawa.dev/projects/neonveil) · [Releases](https://github.com/Kukzze/neon-veil/releases)
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />Chart.js](https://github.com/chartjs/Chart.js)**: a chart in a hidden tab plays its first animation when you open the tab [#12735](https://github.com/chartjs/Chart.js/pull/12735)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />Mermaid](https://github.com/mermaid-js/mermaid)**: error messages name the invisible character that broke your diagram [#9534](https://github.com/mermaid-js/mermaid/pull/9534)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />PixiJS](https://github.com/pixijs/pixijs)**: writable storage buffers work without a GPU layout written by hand [#12604](https://github.com/pixijs/pixijs/pull/12604)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />Recharts](https://github.com/recharts/recharts)**: hovering keeps working when the chart re-renders under your pointer [#8738](https://github.com/recharts/recharts/pull/8738)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />Swiper](https://github.com/nolimits4web/swiper)**: going back in a loop no longer skips slides [#8317](https://github.com/nolimits4web/swiper/pull/8317)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />RuneLite](https://github.com/runelite/runelite)**: a clue hint that fits its box [#20628](https://github.com/runelite/runelite/pull/20628), the Blood Moon Rises methods in the skill calculator [#20613](https://github.com/runelite/runelite/pull/20613)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />RuneLite plugins](https://github.com/runelite/plugin-hub)**: Astrarium [#19521](https://github.com/runelite/plugin-hub/pull/19521), Grotesque Solar Blasts [#19468](https://github.com/runelite/plugin-hub/pull/19468)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />Assembly](https://github.com/anubhab7105/Assembly)**: an optional passphrase for the API keys saved in your browser [#243](https://github.com/anubhab7105/Assembly/pull/243)
 
-**[mongo-next-sentinel](https://github.com/Kukzze/mongo-next-sentinel)** tracks which Next.js routes and server actions check out MongoDB connections without returning them.
+<!-- /waiting -->
 
-<details>
-<summary>Inside the formula engine and connection monitor</summary>
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/titles/apps-day.svg" /><img src="assets/titles/apps.svg" alt="Apps to try" /></picture></h3>
 
-#### Excel Masters
+**[<img src="assets/lanterns/excel-masters.svg" width="36" align="left" alt="" />Excel Masters](https://www.excelmasters.in/)** teaches Excel by letting you write formulas. 579 levels, and the first three are free. It's part of [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) and [MongoDB for Startups](https://www.mongodb.com/startups).<br clear="left" />
+**[<img src="assets/lanterns/chic-builder.svg" width="36" align="left" alt="" />Chic Builder](https://chic-builder.kodawa.dev/)** keeps your workout plan, rest timer and training log on your phone, with or without signal. [Google Play](https://play.google.com/store/apps/details?id=com.kukzze.chicbuilder)<br clear="left" />
+**[<img src="assets/lanterns/barre-minimum.svg" width="36" align="left" alt="" />Barre Minimum](https://barre-minimum.kodawa.dev/)** loops the guitar chord change you keep missing until you stop missing it.<br clear="left" />
+**[<img src="assets/lanterns/kodawa-learn.svg" width="36" align="left" alt="" />kodawa learn](https://learn.kodawa.dev/)** has free coding lessons in eight languages. You run the code right in the browser.<br clear="left" />
+**[<img src="assets/lanterns/kodawa-concepts.svg" width="36" align="left" alt="" />21 Kodawa concepts](https://kodawa.dev/previews)** are there to play with. Break a watch, scratch a record, take a keyboard apart.<br clear="left" />
 
-```mermaid
-flowchart LR
-    F[Formula] --> T[Tokenizer] --> P[Parser] --> A[Syntax tree]
-    A --> E[Evaluator]
-    G[Cell values] --> E
-    E --> R[Result]
-    A --> S[SheetSense diagnostics] --> R
-```
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/titles/hi-day.svg" /><img src="assets/titles/hi.svg" alt="Say hi" /></picture></h3>
 
-#### mongo-next-sentinel
-
-```mermaid
-flowchart LR
-    M[MongoDB pool] --> E[Checkout and return events] --> S[Route statistics]
-    S --> P[Prometheus metrics]
-    S --> H[Health check]
-    S --> B[Circuit breaker]
-```
-
-</details>
-
-### Patches upstream
-
-I documented [origin-keyed agent clusters for MDN](https://github.com/mdn/content/pull/46305), added [`getChannel()` to JDA](https://github.com/discord-jda/JDA/pull/3162) and fixed two Paper checks for [inline Javadoc](https://github.com/PaperMC/Paper/pull/14427) and [nested types](https://github.com/PaperMC/Paper/pull/14430).
-
-[Syncing edits between WhatsApp and Discord](https://github.com/Karvy-Singh/OSdc-wa/pull/30) · [All pull requests ↗](https://github.com/search?q=author%3AKukzze&type=pullrequests)
-
-<details>
-<summary>More projects, plugins and patches</summary>
-
-- [Barre Minimum](https://barre-minimum.kodawa.dev/) loops a tricky guitar passage at a slower speed without changing its pitch.
-- [4EVER SMP](https://kodawa.dev/projects/4ever-smp) is a 3D dashboard for a private game server. The public demo uses sample data.
-- [Astrarium](https://github.com/Kukzze/astrarium) and [Grotesque Solar Blasts](https://github.com/Kukzze/grotesque-solar-blasts) are my RuneLite plugins. [Gamer's Oasis](https://github.com/Kukzze/oasis-smp) collects my server plugins and packs.
-- Other contributions: [Biome](https://github.com/biomejs/biome/pull/12704), [Quest Helper](https://github.com/Zoinkwiz/quest-helper/pull/2875) and [RuneLite](https://github.com/runelite/runelite/pull/20613).
-- Excel Masters is part of [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) and [MongoDB for Startups](https://www.mongodb.com/startups).
-
-</details>
-
-<details>
-<summary>GitHub activity, languages and releases</summary>
+Questions, ideas, bugs or just a hello, all welcome. [Send me an email](mailto:kukzze@excelmasters.in) or open an issue. I'm also on [Instagram](https://www.instagram.com/kukzze/), [YouTube](https://www.youtube.com/@kukzze) and [Discord](https://discord.gg/7vaHhewmtJ). And if you need a website, [Kodawa](https://kodawa.dev/#contact) builds those.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/light/telemetry.svg" />
-  <img src="assets/telemetry.svg" width="100%" alt="Contribution history, language mix and recent upstream pull requests" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/turtle-still.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/turtle-day.svg" />
+  <img src="assets/turtle.svg" width="420" alt="A turtle with a red headband lifts a bamboo bar with lily pads for plates. Thanks for stopping by." />
 </picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/light/shipping.svg" />
-  <img src="assets/shipping.svg" width="100%" alt="Recent commits and releases from my public repositories" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-obsidian-light.svg" />
-  <img src="profile-3d-contrib/profile-obsidian-dark.svg" width="100%" alt="An isometric view of my GitHub contributions" />
-</picture>
-
-</details>
-
-### Get in touch
-
-[Start a project with Kodawa](https://kodawa.dev/#contact) · [Portfolio](https://kukzze.kodawa.dev/) · [Email](mailto:kukzze@excelmasters.in)
-
-[LinkedIn](https://www.linkedin.com/in/kukzze/) · [Instagram](https://www.instagram.com/kukzze/) · [YouTube](https://www.youtube.com/@kukzze) · [Discord](https://discord.gg/7vaHhewmtJ)

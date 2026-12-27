@@ -1,0 +1,45 @@
+name: Update the pond
+
+on:
+  schedule:
+    - cron: "40 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/pond/**", ".github/scripts/pond.mjs", ".github/scripts/profile.mjs", ".github/workflows/pond.yml"]
+
+# The other jobs commit to main as well; queue them so pushes never race.
+concurrency:
+  group: profile-main-commits
+  cancel-in-progress: false
+
+jobs:
+  pond:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Look for new pull requests
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          OWN_ORGS: Koda-wa,ExcelMasters-in,ChicBuilder
+        run: node .github/scripts/profile.mjs
+
+      - name: Commit if something changed
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add README.md assets
+          if git commit -m "docs: update the pond"; then
+            git pull --rebase origin main
+            git push
+          fi
