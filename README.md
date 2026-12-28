@@ -64,7 +64,12 @@ First pull request ever? [git-pond](https://github.com/Kukzze/git-pond/issues) a
 **[<img src="assets/marks/leaf.svg" width="22" alt="" />Swiper](https://github.com/nolimits4web/swiper)**: going back in a loop no longer skips slides [#8317](https://github.com/nolimits4web/swiper/pull/8317)<br />
 **[<img src="assets/marks/leaf.svg" width="22" alt="" />RuneLite](https://github.com/runelite/runelite)**: a clue hint that fits its box [#20628](https://github.com/runelite/runelite/pull/20628), the Blood Moon Rises methods in the skill calculator [#20613](https://github.com/runelite/runelite/pull/20613)<br />
 **[<img src="assets/marks/leaf.svg" width="22" alt="" />RuneLite plugins](https://github.com/runelite/plugin-hub)**: Astrarium [#19521](https://github.com/runelite/plugin-hub/pull/19521), Grotesque Solar Blasts [#19468](https://github.com/runelite/plugin-hub/pull/19468)<br />
-**[<img src="assets/marks/leaf.svg" width="22" alt="" />Assembly](https://github.com/anubhab7105/Assembly)**: an optional passphrase for the API keys saved in your browser [#243](https://github.com/anubhab7105/Assembly/pull/243)
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />One-File-Tools](https://github.com/praveenscience/One-File-Tools)**: diff-patch-applier [#990](https://github.com/praveenscience/One-File-Tools/pull/990)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />ReRu](https://github.com/mansiverma897993/ReRu)**: add SORT and SORT_RO [#280](https://github.com/mansiverma897993/ReRu/pull/280)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />Assembly](https://github.com/anubhab7105/Assembly)**: an optional passphrase for the API keys saved in your browser [#243](https://github.com/anubhab7105/Assembly/pull/243)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />zenv](https://github.com/ashroxy/zenv)**: publish test vectors for password and key derivation [#55](https://github.com/ashroxy/zenv/pull/55), build the Rust crates as one workspace [#54](https://github.com/ashroxy/zenv/pull/54)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />whynot](https://github.com/thecodeworm/whynot)**: split run.go into Unix and Windows files [#91](https://github.com/thecodeworm/whynot/pull/91)<br />
+**[<img src="assets/marks/leaf.svg" width="22" alt="" />Pinakin](https://github.com/youngoat911/Pinakin)**: check who serves the pipe on Windows [#161](https://github.com/youngoat911/Pinakin/pull/161)
 
 <!-- /waiting -->
 
