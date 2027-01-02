@@ -39,7 +39,7 @@ First pull request ever? [git-pond](https://github.com/Kukzze/git-pond/issues) a
 
 <!-- merged -->
 
-88 so far. Thank you to every maintainer who took the time to review them.
+91 so far. Thank you to every maintainer who took the time to review them.
 
 **[<img src="assets/marks/pad.svg" width="22" alt="" />Chart.js](https://github.com/chartjs/Chart.js)**: a chart in a hidden tab plays its first animation when you open the tab [#12735](https://github.com/chartjs/Chart.js/pull/12735)<br />
 **[<img src="assets/marks/pad.svg" width="22" alt="" />Swiper](https://github.com/nolimits4web/swiper)**: going back in a loop no longer skips slides [#8317](https://github.com/nolimits4web/swiper/pull/8317)<br />
@@ -69,6 +69,7 @@ First pull request ever? [git-pond](https://github.com/Kukzze/git-pond/issues) a
 **[<img src="assets/marks/pad.svg" width="22" alt="" />ContestX](https://github.com/itsjayeshk/ContestX)**: show only contests that fit a weekly availability [#55](https://github.com/itsjayeshk/ContestX/pull/55)<br />
 **[<img src="assets/marks/pad.svg" width="22" alt="" />deckrail](https://github.com/neuropathogens/deckrail)**: add desktop notifications on windows [#50](https://github.com/neuropathogens/deckrail/pull/50)<br />
 **[<img src="assets/marks/pad.svg" width="22" alt="" />django-csv-preflight](https://github.com/ramazon07-cmd/django-csv-preflight)**: check that columns are unique together with `--unique-together` [#36](https://github.com/ramazon07-cmd/django-csv-preflight/pull/36), check values against a pattern with `--pattern` [#37](https://github.com/ramazon07-cmd/django-csv-preflight/pull/37)<br />
+**[<img src="assets/marks/pad.svg" width="22" alt="" />golab](https://github.com/dhawalshankar/golab)**: cancel a run that is still going [#33](https://github.com/dhawalshankar/golab/pull/33), run a project with several files [#34](https://github.com/dhawalshankar/golab/pull/34), add a catalog of Go challenges [#35](https://github.com/dhawalshankar/golab/pull/35)<br />
 **[<img src="assets/marks/pad.svg" width="22" alt="" />Flippr](https://github.com/Karvy-Singh/Flippr)**: recommend safer output formats in plan [#22](https://github.com/Karvy-Singh/Flippr/pull/22)<br />
 **[<img src="assets/marks/pad.svg" width="22" alt="" />lastap-agent](https://github.com/Aditya-Sarna/lastap-agent)**: sign releases with a release key and check the APK before publishing [#42](https://github.com/Aditya-Sarna/lastap-agent/pull/42)
 
